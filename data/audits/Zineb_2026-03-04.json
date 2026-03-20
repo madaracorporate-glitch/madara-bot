@@ -1,0 +1,456 @@
+{
+  "audit": {
+    "audit_date": "2026-03-04",
+    "client_name": "Zineb",
+    "total_followers_all_platforms": "2.16M",
+    "instagram_audit": {
+      "username": "@zineb",
+      "aqs_score": 15,
+      "aqs_label": "Très faible",
+      "followers": "4.5K",
+      "followers_exact": 4523,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "followers_growth_annual": "N/A",
+      "engagement_rate": "<0.01%",
+      "er_label": "Critique",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "avg_views_reels": 0,
+      "avg_saves_estime": "0",
+      "avg_shares_estime": "0",
+      "comments_per_100_likes": 0,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "0 posts actuellement",
+      "best_posting_times": [
+        "N/A",
+        "N/A",
+        "N/A"
+      ],
+      "audience_quality": {
+        "real_pct": 0,
+        "influencers_pct": 0,
+        "mass_followers_pct": 0,
+        "suspicious_pct": 0,
+        "quality_score": 15
+      },
+      "audience_demographics": {
+        "top_country": "N/A",
+        "top_country_pct": 0,
+        "country_2": "N/A",
+        "country_2_pct": 0,
+        "top_city": "N/A",
+        "top_city_pct": 0,
+        "age_dominant": "N/A",
+        "age_dominant_pct": 0,
+        "age_18_24_pct": 0,
+        "age_35_44_pct": 0,
+        "gender_female_pct": 0,
+        "gender_male_pct": 0,
+        "interests": [
+          "N/A"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "Aucun",
+        "top_format_pct": 0,
+        "carousels_pct": 0,
+        "photos_pct": 0,
+        "avg_caption_length": 0,
+        "hashtags_per_post": 0,
+        "top_hashtags": [
+          "N/A"
+        ],
+        "comments_authenticity": "Impossible à analyser - pas de contenu"
+      },
+      "growth_trajectory": "Inexistant",
+      "reachability_score": 10,
+      "last_5_posts": []
+    },
+    "tiktok_audit": {
+      "username": "@zineb",
+      "aqs_score": 20,
+      "aqs_label": "Très faible",
+      "followers": "656",
+      "followers_exact": 656,
+      "followers_growth_30d": "N/A",
+      "followers_growth_pct": "N/A",
+      "total_likes": "0",
+      "avg_views": "0",
+      "avg_likes_per_video": "0",
+      "engagement_rate": "0%",
+      "viral_ratio": "0% - pas de contenu",
+      "posting_frequency": "0 videos",
+      "best_posting_times": [
+        "N/A",
+        "N/A"
+      ],
+      "audience_top_countries": [],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 0,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Inexistant",
+      "last_5_videos": []
+    },
+    "youtube_audit": {
+      "channel_name": "zineb el morhir",
+      "subscribers": "2.15M",
+      "subscribers_exact": 2150000,
+      "total_views": "311.6M",
+      "engagement_rate": "1.32%",
+      "growth_30d": "N/A",
+      "growth_annual": "N/A",
+      "top_video": {
+        "title": "تحضير الليمون المصير او الحامض المرقد",
+        "views": "886.4K"
+      },
+      "avg_views_clips": "175K",
+      "avg_views_vlogs": "175K",
+      "avg_views_shorts": "0",
+      "shorts_count": 0,
+      "shorts_performance": "Pas de Shorts - opportunité manquée",
+      "posting_frequency": "Irrégulier",
+      "content_strategy": "Chaîne culinaire marocaine établie depuis 2015, focus sur recettes traditionnelles mais activité récente limitée",
+      "last_5_videos": [
+        {
+          "title": "فكاكة الوحايل في رمضان\"بوتين\" بلا تمارة ماقال لا عجن ولا عمر",
+          "views": "7.7K",
+          "likes": "578",
+          "date": "2026-03-03",
+          "type": "clip"
+        },
+        {
+          "title": "وجبة عشاء خطفت القلوب من ألذ مايكون",
+          "views": "28K",
+          "likes": "1.6K",
+          "date": "2024-10-28",
+          "type": "clip"
+        }
+      ],
+      "growth_trajectory": "Déclin - chaîne établie mais peu d'activité récente"
+    },
+    "spotify_audit": {
+      "artist_name": "Zineb",
+      "monthly_listeners": "0",
+      "monthly_listeners_exact": 0,
+      "total_streams": "0",
+      "spotify_followers": "0",
+      "popularity_score": 0,
+      "growth_listeners_30d": "0%",
+      "top_tracks": [],
+      "editorial_playlists": 0,
+      "algorithmic_playlists": 0,
+      "total_playlist_reach": "0",
+      "listener_top_cities": [],
+      "listener_top_countries": [],
+      "label": "N/A",
+      "distributor": "N/A",
+      "streams_trajectory": "Inexistant",
+      "strategy_analysis": "Profil Spotify créé mais vide - aucune musique uploadée. Priorité absolue pour un artiste musical."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 0,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "0",
+      "social_mentions": 0,
+      "press_mentions": 0,
+      "sync_opportunities": [],
+      "apple_music_status": "non disponible",
+      "deezer_fans": "0",
+      "shazams_30d": "0",
+      "amazon_music_status": "non disponible",
+      "overall_music_presence": "Présence musicale digitale inexistante. Aucune trace sur les principales plateformes de streaming ou d'analytics musicales."
+    },
+    "facebook_audit": {
+      "page_name": "N/A",
+      "page_followers": "0",
+      "engagement_rate": "0%",
+      "avg_reach": "0",
+      "posting_frequency": "0/semaine",
+      "relevance": "Plateforme non exploitée. Facebook reste pertinent pour cibler audiences 35+ dans la musique."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "2.16M followers cumulés",
+      "strongest_platform": "YouTube",
+      "weakest_platform": "Spotify",
+      "platform_synergy": "Énorme déconnexion entre les plateformes. YouTube culinaire vs profils musicaux vides sur IG/TikTok/Spotify. Aucune synergie actuellement. Confusion totale de positionnement.",
+      "content_repurposing": "Aucun recyclage de contenu car deux univers complètement différents - cuisine sur YouTube vs musique sur autres plateformes.",
+      "audience_overlap_estimate": "Probablement très faible overlap entre audience cuisine YouTube et followers musicaux IG/TikTok.",
+      "conversion_funnel": "Aucun funnel existant. L'audience YouTube cuisine ne peut pas se convertir en streams musicaux car pas de musique disponible."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "2.15M d'audience YouTube établie",
+        "Expérience contenu vidéo long-format",
+        "Accompagnement MADARA Community en cours"
+      ],
+      "weaknesses": [
+        "Confusion totale de positionnement (cuisine vs musique)",
+        "Aucune musique disponible sur Spotify",
+        "Profils IG/TikTok complètement inactifs"
+      ],
+      "opportunities": [
+        "Pivot complet vers identité musicale",
+        "Exploiter expertise YouTube pour clips musicaux",
+        "Audience francophone déjà présente"
+      ],
+      "threats": [
+        "Confusion d'identité artistique",
+        "Perte d'audience existante lors du pivot"
+      ]
+    },
+    "overall_score": 25,
+    "overall_grade": "F",
+    "overall_label": "Phase de reconstruction complète",
+    "scores_detailles": {
+      "instagram": 15,
+      "tiktok": 20,
+      "youtube": 45,
+      "spotify": 0,
+      "engagement": 10,
+      "contenu": 5,
+      "croissance": 5,
+      "audience_quality": 15,
+      "music_presence": 0,
+      "cross_platform": 10
+    },
+    "derniers_posts_audit": [],
+    "parcours_artiste": {
+      "phase_actuelle": "Phase zéro - reconstruction identitaire",
+      "evolution_depuis_debut": "Situation paradoxale : forte audience sur YouTube dans la cuisine mais profil musical inexistant. L'accompagnement MADARA démarre sur des bases vides nécessitant une construction from scratch.",
+      "coherence_strategie": "La stratégie MADARA est définie (43 posts planifiés) mais aucune exécution visible. Déconnexion totale entre planning ambitieux et réalité terrain.",
+      "points_amelioration": [
+        "Clarifier définitivement le positionnement artiste vs cuisine",
+        "Uploader première musique sur Spotify",
+        "Commencer à poster sur IG/TikTok selon planning MADARA"
+      ],
+      "victoires": [
+        "Audience YouTube de 2.15M acquise",
+        "Stratégie MADARA mise en place"
+      ],
+      "prochaine_etape_carriere": "Décision cruciale : pivot complet vers la musique ou maintien cuisine. Si musique, lancement immédiat du contenu prévu."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Artiste musical émergent",
+        "handle": "@exemple",
+        "followers": "15K",
+        "er": "2.5%",
+        "monthly_listeners": "50K",
+        "ce_quil_fait_mieux": "Contenu musical régulier, présence Spotify active",
+        "ce_que_notre_client_fait_mieux": "Audience YouTube massive, expérience vidéo"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "Spotify",
+        "action": "Uploader première chanson immédiatement",
+        "impact_attendu": "Existence digitale musicale",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "IG",
+        "action": "Commencer les 30 posts planifiés dans Notion",
+        "impact_attendu": "Activation audience + engagement",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "All",
+        "action": "Clarifier définitivement positionnement artiste",
+        "impact_attendu": "Cohérence stratégique",
+        "delai": "Cette semaine"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "15K",
+      "followers_tt_prevu": "5K",
+      "subscribers_yt_prevu": "2.15M",
+      "monthly_listeners_prevu": "10K",
+      "engagement_rate_prevu": "2%",
+      "objectif_principal": "Construire présence musicale from scratch avec première chanson Spotify et activation réseaux sociaux selon planning MADARA.",
+      "risques": [
+        "Confusion audience YouTube cuisine",
+        "Manque d'exécution malgré stratégie"
+      ],
+      "milestones": [
+        "Première chanson en ligne",
+        "100 posts publiés sur planning",
+        "Premier clip YouTube musical"
+      ]
+    },
+    "forces": [
+      "Audience YouTube massive de 2.15M",
+      "Stratégie MADARA professionnelle définie",
+      "Expertise création contenu vidéo"
+    ],
+    "faiblesses": [
+      "Aucune musique disponible nulle part",
+      "Profils sociaux musicaux totalement inactifs",
+      "Confusion identité cuisine vs musique"
+    ],
+    "strategie_recommandee": "Reconstruction complète de l'identité digitale musicale. Priorité absolue : sortir une première chanson sur Spotify pour exister musicalement. Parallèlement, exécuter rigoureusement le planning MADARA de 43 posts sur IG/TikTok. Décider définitivement si pivot complet vers musique ou maintien dual. Si musique, créer contenu de transition pour audience YouTube cuisine. L'expertise vidéo YouTube peut devenir un atout majeur pour les clips musicaux.",
+    "actions_urgentes": [
+      "Uploader première chanson sur Spotify CETTE semaine",
+      "Publier les premiers posts Instagram du planning MADARA",
+      "Décision définitive positionnement artiste vs cuisine"
+    ],
+    "resume_executif": "Situation critique et paradoxale : 2.15M d'audience YouTube en cuisine mais inexistence totale en tant qu'artiste musical. Aucune musique sur Spotify, profils IG/TikTok vides malgré 43 posts planifiés dans Notion. Score global 25/100 reflète cette déconnexion massive entre audience acquise et objectif musical. Stratégie MADARA excellente mais zéro exécution visible. Urgence absolue : sortir première chanson et activer les réseaux sociaux. Potentiel énorme si pivot réussi."
+  },
+  "scraped": {
+    "ig": {
+      "followers": 4523,
+      "following": 3,
+      "engagement_rate": "<0.01%",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "posts_count": 0,
+      "bio": "",
+      "verified": false,
+      "growth_30d": "0",
+      "growth_30d_pct": "0%",
+      "avg_views_reels": 0,
+      "est_reach": "0",
+      "category": "",
+      "source": "hypeauditor_scrape",
+      "platform": "instagram",
+      "aqs_score": 15
+    },
+    "tt": {
+      "username": "zineb",
+      "platform": "tiktok",
+      "followers": 656,
+      "following": 1,
+      "likes": 0,
+      "videos": 0,
+      "source": "tiktok_free_scrape",
+      "total_likes": 0,
+      "video_count": 0,
+      "nickname": "Zineb",
+      "bio": "",
+      "is_verified": false
+    },
+    "yt": {
+      "channel_name": "zineb el morhir",
+      "channel_id": "UCF0qrUKoJt26nINyAbmYFGQ",
+      "description": "قناة زينب المغير قناة مغربية ضخمة تضم عدد كبير من الفيديوهات المصورة تتطرق فيها السيدة زينب المغير إلى مختلف الوصفات التي تهتم بكل ما يخص الطبخ المغربي الأصيل. قناة زينب المغير تأسست سنة 2015 حيث تستقطب الآن عدد كبير من الزوار من كافة ��بوع الوطن العربي، حيث أن مقرها الرئيسي بالمغرب ومديرتها زينب ال",
+      "subscribers": 2150000,
+      "total_views": 311592659,
+      "video_count": 1909,
+      "created_at": "2015-02-18T11:22:48Z",
+      "avg_views_clips": 175188,
+      "avg_views_shorts": 0,
+      "shorts_count": 0,
+      "recent_videos": [
+        {
+          "title": "فكاكة الوحايل في رمضان\"بوتين\" بلا تمارة ماقال لا عجن ولا عمر 🥰",
+          "views": 7668,
+          "likes": 578,
+          "comments": 36,
+          "published": "2026-03-03T11:22:22Z",
+          "duration": "PT13M16S",
+          "type": "clip"
+        },
+        {
+          "title": "وجبة عشاء خطفت القلوب 🥰من ألذ مايكون",
+          "views": 28015,
+          "likes": 1614,
+          "comments": 64,
+          "published": "2024-10-28T13:30:49Z",
+          "duration": "PT10M8S",
+          "type": "clip"
+        },
+        {
+          "title": "الشباكية ديال زمان مجعبة شاربة العسل مع جميع أسرارها/ معسلات رمضان 2023🌜",
+          "views": 66866,
+          "likes": 2033,
+          "comments": 142,
+          "published": "2023-02-08T13:44:55Z",
+          "duration": "PT13M12S",
+          "type": "clip"
+        },
+        {
+          "title": "فطيرة بدون فرن بحشوة لذيذة وعجين جد رائع /عصير بالمندرين والحامض/اقتراح بسيط كوجبة غذاء أو عشاء",
+          "views": 33591,
+          "likes": 1629,
+          "comments": 197,
+          "published": "2017-11-10T10:55:51Z",
+          "duration": "PT7M41S",
+          "type": "clip"
+        },
+        {
+          "title": "الأعشاب المنسمة herbe de provence",
+          "views": 83279,
+          "likes": 3410,
+          "comments": 263,
+          "published": "2017-03-24T09:00:04Z",
+          "duration": "PT5M9S",
+          "type": "clip"
+        },
+        {
+          "title": "Lait concentré sucré fait maison  اسهل طريقة لتحضير الحليب المركز المحلى",
+          "views": 120494,
+          "likes": 3806,
+          "comments": 289,
+          "published": "2016-02-12T13:20:13Z",
+          "duration": "PT5M37S",
+          "type": "clip"
+        },
+        {
+          "title": "تحضير الليمون المصير او الحامض المرقد",
+          "views": 886400,
+          "likes": 11752,
+          "comments": 503,
+          "published": "2016-02-06T22:36:07Z",
+          "duration": "PT10M2S",
+          "type": "clip"
+        }
+      ],
+      "top_video": {
+        "title": "تحضير الليمون المصير او الحامض المرقد",
+        "views": 886400,
+        "likes": 11752,
+        "comments": 503,
+        "published": "2016-02-06T22:36:07Z",
+        "duration": "PT10M2S",
+        "type": "clip"
+      },
+      "source": "youtube_api_direct"
+    },
+    "spotify": {
+      "artist_name": "Zineb",
+      "spotify_id": "3N2ZDFu2Ake2X0kBHeyFe9",
+      "spotify_url": "https://open.spotify.com/artist/3N2ZDFu2Ake2X0kBHeyFe9",
+      "followers": 0,
+      "popularity": 0,
+      "genres": [],
+      "images": [],
+      "top_tracks": [],
+      "related_artists": [],
+      "albums": [],
+      "source": "spotify_api_direct"
+    },
+    "soundchart": {
+      "soundchart_score": 0,
+      "radio_spins": 0,
+      "playlist_reach": 0,
+      "shazams_30d": 0
+    },
+    "fb": {
+      "page_followers": 0,
+      "engagement_rate": "0%",
+      "page_likes": 0
+    }
+  },
+  "client": {
+    "name": "Zineb",
+    "instagram": "zineb",
+    "tiktok": "zineb"
+  },
+  "date": "2026-03-04T18:26:03.391Z"
+}

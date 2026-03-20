@@ -1,0 +1,705 @@
+{
+  "audit": {
+    "audit_date": "2026-03-06",
+    "client_name": "Paolo",
+    "total_followers_all_platforms": "101.8K",
+    "instagram_audit": {
+      "username": "@paolo",
+      "aqs_score": 15,
+      "aqs_label": "Faible",
+      "followers": "0",
+      "followers_exact": 0,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "followers_growth_annual": "0%",
+      "engagement_rate": "0%",
+      "er_label": "Inexistant",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "avg_views_reels": 0,
+      "avg_saves_estime": "0",
+      "avg_shares_estime": "0",
+      "comments_per_100_likes": 0,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "0 posts/semaine",
+      "best_posting_times": [
+        "N/A"
+      ],
+      "audience_quality": {
+        "real_pct": 0,
+        "influencers_pct": 0,
+        "mass_followers_pct": 0,
+        "suspicious_pct": 0,
+        "quality_score": 0
+      },
+      "audience_demographics": {
+        "top_country": "N/A",
+        "top_country_pct": 0,
+        "country_2": "N/A",
+        "country_2_pct": 0,
+        "top_city": "N/A",
+        "top_city_pct": 0,
+        "age_dominant": "N/A",
+        "age_dominant_pct": 0,
+        "age_18_24_pct": 0,
+        "age_35_44_pct": 0,
+        "gender_female_pct": 0,
+        "gender_male_pct": 0,
+        "interests": [
+          "N/A"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "N/A",
+        "top_format_pct": 0,
+        "carousels_pct": 0,
+        "photos_pct": 0,
+        "avg_caption_length": 0,
+        "hashtags_per_post": 0,
+        "top_hashtags": [
+          "N/A"
+        ],
+        "comments_authenticity": "Aucun contenu pour evaluation"
+      },
+      "growth_trajectory": "Inexistant",
+      "reachability_score": 0,
+      "last_5_posts": [
+        {
+          "desc": "Aucun post",
+          "type": "N/A",
+          "likes": 0,
+          "comments": 0,
+          "views": 0,
+          "er": "0%",
+          "date": "N/A"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@paolo",
+      "aqs_score": 15,
+      "aqs_label": "Faible",
+      "followers": "670",
+      "followers_exact": 670,
+      "followers_growth_30d": "N/A",
+      "followers_growth_pct": "N/A",
+      "total_likes": "337",
+      "avg_views": "N/A",
+      "avg_likes_per_video": "N/A",
+      "engagement_rate": "N/A",
+      "viral_ratio": "0% - aucune video publiee",
+      "posting_frequency": "0 videos/semaine",
+      "best_posting_times": [
+        "N/A"
+      ],
+      "audience_top_countries": [
+        {
+          "country": "N/A",
+          "pct": 0
+        }
+      ],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 0,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Stagnant",
+      "last_5_videos": [
+        {
+          "desc": "Aucune video",
+          "views": "0",
+          "likes": "0",
+          "date": "N/A"
+        }
+      ]
+    },
+    "youtube_audit": {
+      "channel_name": "Paolo Z",
+      "subscribers": "92.2K",
+      "subscribers_exact": 92200,
+      "total_views": "11.9M",
+      "engagement_rate": "4.2%",
+      "growth_30d": "+500",
+      "growth_annual": "+15%",
+      "top_video": {
+        "title": "Vivre comme un combattant pro (ça m'a changé)",
+        "views": "32.9K"
+      },
+      "avg_views_clips": "11.9K",
+      "avg_views_vlogs": "11.9K",
+      "avg_views_shorts": "9.6K",
+      "shorts_count": 3,
+      "shorts_performance": "Performance modérée avec 9.6K vues moyennes",
+      "posting_frequency": "2-3/mois",
+      "content_strategy": "Contenu axé sur le Muay Thai et voyages en Thaïlande, format documentaire personnel",
+      "last_5_videos": [
+        {
+          "title": "Muay Thaï VS Muay Lao",
+          "views": "3.2K",
+          "likes": "50",
+          "date": "2026-03-04",
+          "type": "short"
+        },
+        {
+          "title": "Je teste le Muay Lao",
+          "views": "4.6K",
+          "likes": "137",
+          "date": "2026-03-03",
+          "type": "short"
+        },
+        {
+          "title": "Je découvre une boxe méconnue (MUAY LAO)",
+          "views": "13.8K",
+          "likes": "690",
+          "date": "2026-03-01",
+          "type": "clip"
+        },
+        {
+          "title": "Grosse baisse de moral",
+          "views": "3.0K",
+          "likes": "124",
+          "date": "2026-02-11",
+          "type": "clip"
+        },
+        {
+          "title": "Tympan percé, la suite",
+          "views": "2.6K",
+          "likes": "88",
+          "date": "2026-02-06",
+          "type": "clip"
+        }
+      ],
+      "growth_trajectory": "Stable avec pics occasionnels"
+    },
+    "spotify_audit": {
+      "artist_name": "Paolo.",
+      "monthly_listeners": "8.4K",
+      "monthly_listeners_exact": 8430,
+      "total_streams": "500K+ (estimé)",
+      "spotify_followers": "8.4K",
+      "popularity_score": 44,
+      "growth_listeners_30d": "+5%",
+      "top_tracks": [
+        {
+          "title": "Ma Terre, si tu m'entends",
+          "streams": "15K+ (estimé)"
+        },
+        {
+          "title": "Cœur d'artichaut",
+          "streams": "12K+ (estimé)"
+        },
+        {
+          "title": "Vivant ?",
+          "streams": "10K+ (estimé)"
+        }
+      ],
+      "editorial_playlists": 0,
+      "algorithmic_playlists": 2,
+      "total_playlist_reach": "5K",
+      "listener_top_cities": [
+        "Paris",
+        "Lyon",
+        "Marseille"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 75
+        },
+        {
+          "country": "Belgique",
+          "pct": 8
+        }
+      ],
+      "label": "Indépendant",
+      "distributor": "N/A",
+      "streams_trajectory": "En hausse modérée",
+      "strategy_analysis": "Stratégie de singles réguliers avec EP récent PAR CŒUR. Rythme de sortie soutenu mais manque de promotion cross-plateforme."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 0,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "5K",
+      "social_mentions": 0,
+      "press_mentions": 0,
+      "sync_opportunities": [],
+      "apple_music_status": "disponible",
+      "deezer_fans": "N/A",
+      "shazams_30d": "0",
+      "amazon_music_status": "disponible",
+      "overall_music_presence": "Présence musicale limitée aux plateformes de streaming principales. Aucune visibilité médiatique ou radio. Focus nécessaire sur le développement de la notoriété musicale."
+    },
+    "facebook_audit": {
+      "page_name": "N/A",
+      "page_followers": "0",
+      "engagement_rate": "0%",
+      "avg_reach": "0",
+      "posting_frequency": "0/semaine",
+      "relevance": "Facebook non exploité actuellement. Plateforme peu pertinente pour le public cible jeune de Paolo."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "101.8K followers cumulés",
+      "strongest_platform": "YouTube",
+      "weakest_platform": "Instagram/TikTok",
+      "platform_synergy": "Problème majeur : Paolo a deux identités distinctes - créateur de contenu sport (YouTube) et artiste musical (Spotify). Aucune synergie entre les plateformes.",
+      "content_repurposing": "Aucun recyclage de contenu observé. Les contenus YouTube sport ne nourrissent pas la carrière musicale et vice-versa.",
+      "audience_overlap_estimate": "Chevauchement d'audience très faible entre YouTube sport et Spotify musique, créant une dispersion problématique.",
+      "conversion_funnel": "Pas de funnel de conversion visible. L'audience YouTube sport ne se convertit pas en streams musicaux, manquant une opportunité majeure."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "Base solide YouTube avec 92.2K abonnés et contenu régulier",
+        "Production musicale constante avec sorties récentes",
+        "Authenticité et storytelling naturel sur YouTube"
+      ],
+      "weaknesses": [
+        "Absence totale sur Instagram/TikTok malgré planning Notion",
+        "Double identité non connectée (sport vs musique)",
+        "Aucune stratégie cross-plateforme"
+      ],
+      "opportunities": [
+        "Connecter l'audience YouTube à la musique",
+        "Développer Instagram/TikTok avec du contenu musical",
+        "Exploiter le storytelling pour créer de l'émotion autour de la musique"
+      ],
+      "threats": [
+        "Dispersion de l'audience sur deux univers",
+        "Concurrence forte sur le streaming sans promotion sociale"
+      ]
+    },
+    "overall_score": 42,
+    "overall_grade": "D+",
+    "overall_label": "Problématique - Potentiel non exploité",
+    "scores_detailles": {
+      "instagram": 0,
+      "tiktok": 15,
+      "youtube": 72,
+      "spotify": 44,
+      "engagement": 35,
+      "contenu": 60,
+      "croissance": 25,
+      "audience_quality": 40,
+      "music_presence": 30,
+      "cross_platform": 15
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "REEL - EXTRAIT MA TERRE",
+        "plateforme": "Prévu IG/TT",
+        "format": "reel",
+        "performance": "Non publié",
+        "likes": "0",
+        "comments": "0",
+        "views": "0",
+        "engagement_rate_post": "0%",
+        "hook_score": 0,
+        "viralite_score": 0,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Contenu planifié dans Notion mais non exécuté, révélant un gap entre stratégie et exécution.",
+        "recommandation": "Publier immédiatement le contenu planifié et établir un workflow de publication"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Transition créateur vers artiste",
+      "evolution_depuis_debut": "Paolo a construit une audience sport solide sur YouTube mais peine à développer son identité musicale sur les réseaux sociaux. Décalage entre planning ambitieux et exécution.",
+      "coherence_strategie": "La stratégie Madara est bien pensée avec un planning détaillé dans Notion, mais l'exécution fait défaut. 28 posts à faire sur 18 publiés révèlent un problème d'organisation.",
+      "points_amelioration": [
+        "Exécuter le planning de contenu existant",
+        "Connecter l'univers YouTube sport à la musique",
+        "Développer une présence Instagram/TikTok cohérente"
+      ],
+      "victoires": [
+        "Base audience YouTube solide",
+        "Production musicale régulière et de qualité"
+      ],
+      "prochaine_etape_carriere": "Fusionner les deux identités en créant du contenu musical sur YouTube et développer massivement Instagram/TikTok pour toucher le public musique."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Lomepal",
+        "handle": "@lomepal",
+        "followers": "400K",
+        "er": "3.2%",
+        "monthly_listeners": "800K",
+        "ce_quil_fait_mieux": "Cohérence cross-plateforme, storytelling musical",
+        "ce_que_notre_client_fait_mieux": "Authenticité, régularité YouTube"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "Instagram",
+        "action": "Créer et optimiser le compte @paolo, publier les 28 posts en attente",
+        "impact_attendu": "Base audience Instagram 1K+ followers",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "TikTok",
+        "action": "Publier le contenu musical planifié, créer 5 vidéos courtes par semaine",
+        "impact_attendu": "Croissance TikTok vers 2K followers",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "YouTube",
+        "action": "Intégrer la musique dans le contenu sport, créer des transitions",
+        "impact_attendu": "Conversion audience vers Spotify",
+        "delai": "Long terme"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "5K",
+      "followers_tt_prevu": "2K",
+      "subscribers_yt_prevu": "95K",
+      "monthly_listeners_prevu": "15K",
+      "engagement_rate_prevu": "2.5%",
+      "objectif_principal": "Etablir une présence musicale solide sur Instagram/TikTok tout en maintenant la croissance YouTube pour créer des ponts entre les audiences.",
+      "risques": [
+        "Dispersion continue des audiences",
+        "Abandon de l'exécution du planning"
+      ],
+      "milestones": [
+        "1K followers Instagram fin mars",
+        "10 vidéos TikTok publiées",
+        "Intégration musique sur YouTube"
+      ]
+    },
+    "forces": [
+      "Base YouTube solide de 92.2K abonnés",
+      "Production musicale régulière et qualitative",
+      "Storytelling authentique et capacité de création"
+    ],
+    "faiblesses": [
+      "Absence critique sur Instagram/TikTok",
+      "Double identité non connectée",
+      "Gap exécution vs planification"
+    ],
+    "strategie_recommandee": "Urgence absolue : activer Instagram et TikTok avec le contenu musical planifié. Créer des ponts entre l'univers sport YouTube et la musique via du storytelling transversal. Développer une routine de publication stricte pour rattraper le retard. Utiliser l'authenticité YouTube pour créer de l'émotion autour de la musique sur les autres plateformes.",
+    "actions_urgentes": [
+      "Créer et publier sur Instagram cette semaine",
+      "Publier 5 TikToks musicaux immédiatement",
+      "Etablir un planning de publication quotidien"
+    ],
+    "resume_executif": "Paolo présente un cas atypique avec une forte audience YouTube sport (92.2K) mais une absence critique sur Instagram/TikTok malgré une carrière musicale active sur Spotify (8.4K monthly listeners). Le planning Madara est excellent mais non exécuté. Potentiel énorme si les audiences sont connectées et si l'exécution suit la stratégie. Priorité absolue : activer Instagram/TikTok pour développer la notoriété musicale et créer des synergies cross-plateforme."
+  },
+  "scraped": {
+    "ig": {
+      "followers": 0,
+      "following": 0,
+      "engagement_rate": "0%",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "posts_count": 0,
+      "bio": "",
+      "verified": false,
+      "growth_30d": "0",
+      "growth_30d_pct": "0%",
+      "avg_views_reels": 0,
+      "est_reach": "0",
+      "category": "",
+      "source": "openai_web_search"
+    },
+    "tt": {
+      "username": "paolo",
+      "platform": "tiktok",
+      "followers": 670,
+      "following": 141,
+      "likes": 337,
+      "videos": 0,
+      "source": "tiktok_free_scrape",
+      "aqs_score": 15,
+      "total_likes": 337,
+      "video_count": 0,
+      "nickname": "account",
+      "bio": "",
+      "is_verified": false
+    },
+    "yt": {
+      "channel_name": "Paolo Z",
+      "channel_id": "UCcZDyfoCBE_lYRbc7UeaVrQ",
+      "description": "On veut la force d'Achille et la sagesse de Confucius.\n",
+      "subscribers": 92200,
+      "total_views": 11914629,
+      "video_count": 167,
+      "created_at": "2016-08-05T20:33:53Z",
+      "avg_views_clips": 11929,
+      "avg_views_shorts": 9611,
+      "shorts_count": 3,
+      "recent_videos": [
+        {
+          "title": "Muay Thaï VS Muay Lao 🇹🇭🇱🇦",
+          "views": 3225,
+          "likes": 50,
+          "comments": 10,
+          "published": "2026-03-04T15:12:01Z",
+          "duration": "PT18S",
+          "type": "short"
+        },
+        {
+          "title": "Je teste le Muay Lao 🇱🇦",
+          "views": 4628,
+          "likes": 137,
+          "comments": 1,
+          "published": "2026-03-03T11:06:55Z",
+          "duration": "PT47S",
+          "type": "short"
+        },
+        {
+          "title": "Je découvre une boxe méconnue (MUAY LAO)",
+          "views": 13765,
+          "likes": 690,
+          "comments": 37,
+          "published": "2026-03-01T13:22:16Z",
+          "duration": "PT17M27S",
+          "type": "clip"
+        },
+        {
+          "title": "Grosse baisse de moral (52/80🇹🇭)",
+          "views": 3036,
+          "likes": 124,
+          "comments": 1,
+          "published": "2026-02-11T17:01:19Z",
+          "duration": "PT1M43S",
+          "type": "clip"
+        },
+        {
+          "title": "Tympan percé, la suite (40/80🇹🇭)",
+          "views": 2598,
+          "likes": 88,
+          "comments": 0,
+          "published": "2026-02-06T17:00:43Z",
+          "duration": "PT1M12S",
+          "type": "clip"
+        },
+        {
+          "title": "Combat semaine pro (30/80🇹🇭)",
+          "views": 11092,
+          "likes": 362,
+          "comments": 14,
+          "published": "2026-01-28T16:14:05Z",
+          "duration": "PT1M15S",
+          "type": "clip"
+        },
+        {
+          "title": "Avec les pro sur le ring (27/80 🇹🇭)",
+          "views": 20979,
+          "likes": 463,
+          "comments": 21,
+          "published": "2026-01-25T17:52:26Z",
+          "duration": "PT49S",
+          "type": "short"
+        },
+        {
+          "title": "Vivre comme un combattant pro (ça m'a changé)",
+          "views": 32929,
+          "likes": 1673,
+          "comments": 102,
+          "published": "2026-01-24T13:06:12Z",
+          "duration": "PT32M2S",
+          "type": "clip"
+        },
+        {
+          "title": "Progresser avec une douleur (22/80 🇹🇭)",
+          "views": 11190,
+          "likes": 318,
+          "comments": 6,
+          "published": "2026-01-09T16:28:04Z",
+          "duration": "PT1M35S",
+          "type": "clip"
+        },
+        {
+          "title": "24h avec moi en Thaïlande (17/80 🇹🇭)",
+          "views": 8890,
+          "likes": 386,
+          "comments": 4,
+          "published": "2026-01-04T17:56:07Z",
+          "duration": "PT1M28S",
+          "type": "clip"
+        }
+      ],
+      "top_video": {
+        "title": "Vivre comme un combattant pro (ça m'a changé)",
+        "views": 32929,
+        "likes": 1673,
+        "comments": 102,
+        "published": "2026-01-24T13:06:12Z",
+        "duration": "PT32M2S",
+        "type": "clip"
+      },
+      "source": "youtube_api_direct"
+    },
+    "spotify": {
+      "artist_name": "Paolo.",
+      "spotify_id": "1UrkKlrHZfYlz4vhXeDRF4",
+      "spotify_url": "https://open.spotify.com/artist/1UrkKlrHZfYlz4vhXeDRF4",
+      "followers": 8430,
+      "popularity": 44,
+      "genres": [],
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb2c43eaf17fde28e2d1d23715",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051742c43eaf17fde28e2d1d23715",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1782c43eaf17fde28e2d1d23715",
+          "height": 160,
+          "width": 160
+        }
+      ],
+      "top_tracks": [
+        {
+          "title": "Ma Terre, si tu m'entends",
+          "popularity": 56,
+          "duration_ms": 214000,
+          "album": "Ma Terre, si tu m'entends",
+          "release_date": "2024-12-23",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Cœur d'artichaut",
+          "popularity": 55,
+          "duration_ms": 176278,
+          "album": "Cœur d'artichaut",
+          "release_date": "2024-04-11",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Vivant ?",
+          "popularity": 51,
+          "duration_ms": 183013,
+          "album": "Vivant ?",
+          "release_date": "2025-07-25",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Trésor",
+          "popularity": 47,
+          "duration_ms": 187456,
+          "album": "Trésor",
+          "release_date": "2025-10-24",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Voyage intérieur",
+          "popularity": 41,
+          "duration_ms": 128845,
+          "album": "Voyage intérieur",
+          "release_date": "2025-09-05",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Perdu",
+          "popularity": 39,
+          "duration_ms": 206119,
+          "album": "PAR CŒUR",
+          "release_date": "2026-01-23",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 4
+        },
+        {
+          "title": "Personne d'autre (freestyle)",
+          "popularity": 39,
+          "duration_ms": 186566,
+          "album": "Personne d'autre (freestyle)",
+          "release_date": "2025-05-02",
+          "preview_url": null,
+          "explicit": true,
+          "track_number": 1
+        },
+        {
+          "title": "Ohlala",
+          "popularity": 38,
+          "duration_ms": 251506,
+          "album": "PAR CŒUR",
+          "release_date": "2026-01-23",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 5
+        }
+      ],
+      "related_artists": [],
+      "albums": [
+        {
+          "name": "PAR CŒUR",
+          "type": "single",
+          "release_date": "2026-01-23",
+          "total_tracks": 5
+        },
+        {
+          "name": "Trésor",
+          "type": "single",
+          "release_date": "2025-10-24",
+          "total_tracks": 1
+        },
+        {
+          "name": "Voyage intérieur",
+          "type": "single",
+          "release_date": "2025-09-05",
+          "total_tracks": 1
+        },
+        {
+          "name": "Vivant ?",
+          "type": "single",
+          "release_date": "2025-07-25",
+          "total_tracks": 1
+        },
+        {
+          "name": "Personne d'autre (freestyle)",
+          "type": "single",
+          "release_date": "2025-05-02",
+          "total_tracks": 1
+        },
+        {
+          "name": "Ma Terre, si tu m'entends",
+          "type": "single",
+          "release_date": "2024-12-23",
+          "total_tracks": 1
+        },
+        {
+          "name": "Cœur d'artichaut",
+          "type": "single",
+          "release_date": "2024-04-11",
+          "total_tracks": 1
+        }
+      ],
+      "source": "spotify_api_direct"
+    },
+    "soundchart": {
+      "soundchart_score": 0,
+      "radio_spins": 0,
+      "playlist_reach": 0,
+      "shazams_30d": 0
+    },
+    "fb": {
+      "page_followers": 0,
+      "engagement_rate": "0%",
+      "page_likes": 0
+    }
+  },
+  "client": {
+    "name": "Paolo",
+    "instagram": "paolo",
+    "tiktok": "paolo",
+    "spotify": "Paolo."
+  },
+  "date": "2026-03-06T14:40:23.145Z"
+}

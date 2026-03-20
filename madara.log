@@ -1,0 +1,7 @@
+[dotenv@17.3.1] injecting env (14) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+  Madara Dashboard :: http://localhost:3000
+  Madara: madara-community-6726 [OK]
+  NZT:    nzt-6446 [OK]
+  Powens: madaraformation-sandbox [OK]
+

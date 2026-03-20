@@ -1,0 +1,13 @@
+[
+  {
+    "id": "madara-formations-bnp",
+    "name": "Madara Formations",
+    "bank": "BNP Paribas",
+    "iban": "",
+    "bic": "BNPAFRPPXXX",
+    "balance": 14407.53,
+    "currency": "EUR",
+    "last_import": "2026-03-04T20:22:20.456Z",
+    "total_transactions": 13
+  }
+]

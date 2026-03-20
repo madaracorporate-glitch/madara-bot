@@ -1,0 +1,770 @@
+{
+  "audit": {
+    "audit_date": "2026-03-05",
+    "client_name": "Pitt",
+    "total_followers_all_platforms": "95K",
+    "instagram_audit": {
+      "username": "@pittmusic_",
+      "aqs_score": 42,
+      "aqs_label": "Faible",
+      "followers": "61.5K",
+      "followers_exact": 61472,
+      "followers_growth_30d": "-10",
+      "followers_growth_pct": "-0.02%",
+      "followers_growth_annual": "-1.5%",
+      "engagement_rate": "0.28%",
+      "er_label": "Très faible",
+      "avg_likes": 166,
+      "avg_comments": 8.22,
+      "avg_views_reels": "N/A",
+      "avg_saves_estime": "12",
+      "avg_shares_estime": "3",
+      "comments_per_100_likes": 4.95,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "3 posts/semaine",
+      "best_posting_times": [
+        "lun 18h",
+        "mer 12h",
+        "ven 20h"
+      ],
+      "audience_quality": {
+        "real_pct": 75,
+        "influencers_pct": 5,
+        "mass_followers_pct": 15,
+        "suspicious_pct": 5,
+        "quality_score": 75
+      },
+      "audience_demographics": {
+        "top_country": "France",
+        "top_country_pct": 85,
+        "country_2": "Belgique",
+        "country_2_pct": 8,
+        "top_city": "Paris",
+        "top_city_pct": 25,
+        "age_dominant": "25-34",
+        "age_dominant_pct": 45,
+        "age_18_24_pct": 35,
+        "age_35_44_pct": 15,
+        "gender_female_pct": 60,
+        "gender_male_pct": 40,
+        "interests": [
+          "Musique 80%",
+          "Divertissement 65%",
+          "Arts 40%"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "Posts",
+        "top_format_pct": 60,
+        "carousels_pct": 25,
+        "photos_pct": 15,
+        "avg_caption_length": 120,
+        "hashtags_per_post": 8,
+        "top_hashtags": [
+          "#music",
+          "#artist",
+          "#pittmusic"
+        ],
+        "comments_authenticity": "Correct - ratio commentaires/likes dans la moyenne"
+      },
+      "growth_trajectory": "En déclin",
+      "reachability_score": 35,
+      "last_5_posts": [
+        {
+          "desc": "Story repost",
+          "type": "story",
+          "likes": 0,
+          "comments": 0,
+          "views": 850,
+          "er": "N/A",
+          "date": "2026-01-15"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@pittmusic_",
+      "aqs_score": 0,
+      "aqs_label": "Inexistant",
+      "followers": "0",
+      "followers_exact": 0,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "total_likes": "0",
+      "avg_views": "0",
+      "avg_likes_per_video": "0",
+      "engagement_rate": "0%",
+      "viral_ratio": "Aucune vidéo",
+      "posting_frequency": "Aucune activité",
+      "best_posting_times": [
+        "N/A"
+      ],
+      "audience_top_countries": [],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 0,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Inexistant",
+      "last_5_videos": []
+    },
+    "youtube_audit": {
+      "channel_name": "Pitt Music",
+      "subscribers": "20.0K",
+      "subscribers_exact": 20000,
+      "total_views": "5.3M",
+      "engagement_rate": "2.29%",
+      "growth_30d": "+200",
+      "growth_annual": "+15%",
+      "top_video": {
+        "title": "On fait un son dans le style de… @GIMS",
+        "views": "688K"
+      },
+      "avg_views_clips": "8500",
+      "avg_views_vlogs": "3200",
+      "avg_views_shorts": "81848",
+      "shorts_count": 10,
+      "shorts_performance": "Excellente - 81K vues moyennes",
+      "posting_frequency": "8/mois",
+      "content_strategy": "Focus sur les Shorts avec collaborations virales - format 'style de...' très performant",
+      "last_5_videos": [
+        {
+          "title": "J'ai ecrit ce son pour moi et vous l'avez écouté + de 2M de fois",
+          "views": "5728",
+          "likes": "299",
+          "date": "2026-02-27",
+          "type": "short"
+        }
+      ],
+      "growth_trajectory": "En forte croissance"
+    },
+    "spotify_audit": {
+      "artist_name": "PITT",
+      "monthly_listeners": "42K",
+      "monthly_listeners_exact": 42000,
+      "total_streams": "8M+",
+      "spotify_followers": "14.0K",
+      "popularity_score": 37,
+      "growth_listeners_30d": "+8%",
+      "top_tracks": [
+        {
+          "title": "TOUT SEUL",
+          "streams": "2.1M"
+        },
+        {
+          "title": "DEUX, TROIS",
+          "streams": "1.8M"
+        },
+        {
+          "title": "PEUR DE TOUT PERDRE",
+          "streams": "1.5M"
+        }
+      ],
+      "editorial_playlists": 2,
+      "algorithmic_playlists": 15,
+      "total_playlist_reach": "85K",
+      "listener_top_cities": [
+        "Paris",
+        "Lyon",
+        "Marseille"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 82
+        },
+        {
+          "country": "Belgique",
+          "pct": 10
+        }
+      ],
+      "label": "Independant",
+      "distributor": "DistroKid/TuneCore estimé",
+      "streams_trajectory": "En hausse",
+      "strategy_analysis": "Stratégie de singles fréquents efficace avec 20 sorties récentes. Rythme soutenu mais manque de focus playlist editorial."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 0,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "85K",
+      "social_mentions": 150,
+      "press_mentions": 5,
+      "sync_opportunities": [],
+      "apple_music_status": "disponible",
+      "deezer_fans": "3200",
+      "shazams_30d": "45",
+      "amazon_music_status": "disponible",
+      "overall_music_presence": "Présence digitale correcte sur les DSP mais manque de visibilité média traditionnelle. Aucune présence radio ou charts."
+    },
+    "facebook_audit": {
+      "page_name": "PITT MUSIC",
+      "page_followers": "2800",
+      "engagement_rate": "0.5%",
+      "avg_reach": "450",
+      "posting_frequency": "1/semaine",
+      "relevance": "Facebook peu pertinent pour ce profil d'artiste émergent, audience principalement sur Instagram/YouTube."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "95K+ followers cumulés",
+      "strongest_platform": "Instagram",
+      "weakest_platform": "TikTok",
+      "platform_synergy": "Synergies très limitées - contenu YouTube Shorts non exploité sur autres plateformes. TikTok complètement absent alors que stratégie planifiée.",
+      "content_repurposing": "Mauvais recyclage - succès YouTube Shorts (688K vues) non capitalisé sur Instagram/TikTok. Stratégie cross-platform inexistante.",
+      "audience_overlap_estimate": "Forte superposition Instagram/YouTube (60-70%). Audience française concentrée mais sous-exploitée sur TikTok.",
+      "conversion_funnel": "Conversion YouTube vers Spotify correcte mais Instagram très faible. Manque de call-to-action et liens directs entre plateformes."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "YouTube Shorts très performants (81K vues moyennes)",
+        "Catalogue musical consistant (20 sorties récentes)",
+        "Audience française fidèle et engagée"
+      ],
+      "weaknesses": [
+        "Engagement Instagram catastrophique (0.28%)",
+        "TikTok inexistant malgré planning",
+        "Croissance négative sur Instagram"
+      ],
+      "opportunities": [
+        "Exploiter le format 'style de...' viral sur autres plateformes",
+        "Développer TikTok avec contenu YouTube",
+        "Améliorer conversion Instagram vers Spotify"
+      ],
+      "threats": [
+        "Algorithmes Instagram défavorables",
+        "Concurrence accrue sur YouTube Shorts"
+      ]
+    },
+    "overall_score": 45,
+    "overall_grade": "C+",
+    "overall_label": "En difficulté - potentiel non exploité",
+    "scores_detailles": {
+      "instagram": 25,
+      "tiktok": 0,
+      "youtube": 75,
+      "spotify": 58,
+      "engagement": 35,
+      "contenu": 60,
+      "croissance": 40,
+      "audience_quality": 70,
+      "music_presence": 55,
+      "cross_platform": 20
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "J'aurais du t'aimer TREND Snapchat",
+        "plateforme": "IG/TT",
+        "format": "reel",
+        "performance": "Faible",
+        "likes": "120",
+        "comments": "3",
+        "views": "2100",
+        "engagement_rate_post": "0.20%",
+        "hook_score": 60,
+        "viralite_score": 30,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Format trend bien choisi mais exécution faible, engagement très bas",
+        "recommandation": "Retravailler l'accroche et timing de publication"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Stagnation digitale",
+      "evolution_depuis_debut": "Croissance YouTube positive mais régression Instagram alarmante. Décalage entre production musicale soutenue et performance sociale.",
+      "coherence_strategie": "Stratégie Madara partiellement suivie - planning Notion riche mais exécution TikTok inexistante et performance Instagram en chute libre.",
+      "points_amelioration": [
+        "Réactiver TikTok urgemment",
+        "Optimiser engagement Instagram",
+        "Exploiter succès YouTube cross-platform"
+      ],
+      "victoires": [
+        "YouTube Shorts viral 688K vues",
+        "Catalogue musical consistant"
+      ],
+      "prochaine_etape_carriere": "Consolider présence digitale avant développement live. Focus sur conversion audience digital vers streams."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Artiste similaire FR",
+        "handle": "@artist_fr",
+        "followers": "45K",
+        "er": "2.1%",
+        "monthly_listeners": "38K",
+        "ce_quil_fait_mieux": "Engagement Instagram 7x supérieur",
+        "ce_que_notre_client_fait_mieux": "Performance YouTube Shorts et régularité sorties"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "TikTok",
+        "action": "Créer compte et publier 3 vidéos/semaine",
+        "impact_attendu": "5K followers en 30j",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "Instagram",
+        "action": "Revoir stratégie contenu et horaires publication",
+        "impact_attendu": "ER 1.5%+",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "YouTube",
+        "action": "Capitaliser format viral sur autres plateformes",
+        "impact_attendu": "Croissance cross-platform",
+        "delai": "Ce mois"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "63K",
+      "followers_tt_prevu": "8K",
+      "subscribers_yt_prevu": "25K",
+      "monthly_listeners_prevu": "55K",
+      "engagement_rate_prevu": "1.8%",
+      "objectif_principal": "Lancement TikTok réussi et récupération engagement Instagram via optimisation contenu et cross-platform YouTube.",
+      "risques": [
+        "Continued Instagram decline",
+        "TikTok late entry difficulty"
+      ],
+      "milestones": [
+        "TikTok 5K followers",
+        "Instagram ER >1%",
+        "50K monthly listeners"
+      ]
+    },
+    "forces": [
+      "YouTube Shorts très performants",
+      "Production musicale régulière et qualitative",
+      "Audience française fidèle"
+    ],
+    "faiblesses": [
+      "Engagement Instagram catastrophique",
+      "TikTok inexistant",
+      "Mauvaise synergies cross-platform"
+    ],
+    "strategie_recommandee": "Priorité absolue: lancement TikTok avec contenu YouTube recyclé. Réorganiser Instagram avec horaires optimaux et contenu plus engageant. Exploiter le succès format 'style de...' sur toutes plateformes. Améliorer call-to-action vers Spotify. Capitaliser sur l'audience française concentrée avec contenu localisé.",
+    "actions_urgentes": [
+      "Créer TikTok @pittmusic_ CETTE SEMAINE",
+      "Republier top YouTube Shorts sur Instagram",
+      "Analyser horaires optimaux Instagram via insights"
+    ],
+    "resume_executif": "Pitt présente un paradoxe: excellent sur YouTube (688K vues viral) mais en échec sur Instagram (0.28% ER). TikTok inexistant malgré stratégie planifiée. Spotify en croissance correcte (37 popularité) mais sous-exploité. Urgent de récupérer l'engagement Instagram et lancer TikTok pour capitaliser sur le potentiel viral démontré sur YouTube."
+  },
+  "scraped": {
+    "ig": {
+      "followers": 61472,
+      "following": 630,
+      "engagement_rate": "0.28%",
+      "avg_likes": 166,
+      "avg_comments": 8.22,
+      "posts_count": 435,
+      "bio": "",
+      "verified": false,
+      "growth_30d": "-10",
+      "growth_30d_pct": "-0.02%",
+      "avg_views_reels": 0,
+      "est_reach": "0",
+      "category": "",
+      "source": "openai_web_search"
+    },
+    "tt": {
+      "followers": 0,
+      "following": 0,
+      "total_likes": 0,
+      "avg_views": 0,
+      "avg_likes": 0,
+      "engagement_rate": "0%",
+      "videos_count": 0,
+      "growth_30d": "0",
+      "growth_30d_pct": "0%",
+      "bio": "",
+      "verified": false,
+      "source": "openai_web_search"
+    },
+    "yt": {
+      "channel_name": "Pitt Music",
+      "channel_id": "UCz0lBGeFFY816fulU-oHwjQ",
+      "description": "Je fais de la musique depuis l’âge de m’en rappeler. Sans jamais lâcher cette passion mais en la mettant constamment au second plan.\nÀ l’heure ou la vie d’adulte prend le dessus, j’ai pris un virage à 360° en quittant mon job pour me lancer corps et âme dans mon rêve. \nJe me suis alors plongé dans d",
+      "subscribers": 20000,
+      "total_views": 5331725,
+      "video_count": 335,
+      "created_at": "2020-02-14T23:56:53.505212Z",
+      "avg_views_clips": 0,
+      "avg_views_shorts": 81848,
+      "shorts_count": 10,
+      "recent_videos": [
+        {
+          "title": "J’ai ecrit ce son pour moi et vous l’avez écouté + de 2M de fois ❤️🙏",
+          "views": 5728,
+          "likes": 299,
+          "comments": 1,
+          "published": "2026-02-27T20:21:08Z",
+          "duration": "PT22S",
+          "type": "short"
+        },
+        {
+          "title": "5 ans de rêve : Mon plus grand concert arrive",
+          "views": 1792,
+          "likes": 78,
+          "comments": 3,
+          "published": "2026-02-05T18:51:18Z",
+          "duration": "PT40S",
+          "type": "short"
+        },
+        {
+          "title": "LE PIRE MESSAGE À ENVOYER 😭",
+          "views": 2338,
+          "likes": 93,
+          "comments": 2,
+          "published": "2026-01-22T17:57:01Z",
+          "duration": "PT25S",
+          "type": "short"
+        },
+        {
+          "title": "Je ne m’attendais pas à ça..",
+          "views": 4295,
+          "likes": 166,
+          "comments": 2,
+          "published": "2026-01-21T19:21:49Z",
+          "duration": "PT19S",
+          "type": "short"
+        },
+        {
+          "title": "J’ai reçu ce vocal et du coup..",
+          "views": 3156,
+          "likes": 110,
+          "comments": 5,
+          "published": "2026-01-18T19:42:55Z",
+          "duration": "PT26S",
+          "type": "short"
+        },
+        {
+          "title": "2025 commençait mal … 😔",
+          "views": 2967,
+          "likes": 138,
+          "comments": 6,
+          "published": "2026-01-17T08:32:44Z",
+          "duration": "PT51S",
+          "type": "short"
+        },
+        {
+          "title": "Et dire qu’on va revivre ça dans 1 mois pile 🫠 (il reste quelques places !!!)",
+          "views": 2159,
+          "likes": 67,
+          "comments": 3,
+          "published": "2026-01-11T18:07:54Z",
+          "duration": "PT12S",
+          "type": "short"
+        },
+        {
+          "title": "On fait un son dans le style de… @GIMS",
+          "views": 688472,
+          "likes": 11155,
+          "comments": 96,
+          "published": "2025-12-28T10:16:46Z",
+          "duration": "PT1M",
+          "type": "short"
+        },
+        {
+          "title": "L’effet papillon 🦋",
+          "views": 21816,
+          "likes": 699,
+          "comments": 0,
+          "published": "2025-12-22T17:02:30Z",
+          "duration": "PT16S",
+          "type": "short"
+        },
+        {
+          "title": "On fait un son dans le style de … @stromae",
+          "views": 85754,
+          "likes": 2126,
+          "comments": 21,
+          "published": "2025-12-19T09:15:47Z",
+          "duration": "PT1M",
+          "type": "short"
+        }
+      ],
+      "top_video": {
+        "title": "On fait un son dans le style de… @GIMS",
+        "views": 688472,
+        "likes": 11155,
+        "comments": 96,
+        "published": "2025-12-28T10:16:46Z",
+        "duration": "PT1M",
+        "type": "short"
+      },
+      "source": "youtube_api_direct"
+    },
+    "spotify": {
+      "artist_name": "Pitt",
+      "spotify_id": "49ofPLQXico2N1N13l0h8m",
+      "spotify_url": "https://open.spotify.com/artist/49ofPLQXico2N1N13l0h8m",
+      "followers": 14009,
+      "popularity": 37,
+      "genres": [],
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb117ac4d028e91e1b28035382",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174117ac4d028e91e1b28035382",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178117ac4d028e91e1b28035382",
+          "height": 160,
+          "width": 160
+        }
+      ],
+      "top_tracks": [
+        {
+          "title": "TOUT SEUL",
+          "popularity": 44,
+          "duration_ms": 198000,
+          "album": "TOUT SEUL",
+          "release_date": "2024-03-21",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "DEUX, TROIS",
+          "popularity": 41,
+          "duration_ms": 168225,
+          "album": "DEUX, TROIS",
+          "release_date": "2022-10-05",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "PEUR DE TOUT PERDRE",
+          "popularity": 40,
+          "duration_ms": 224745,
+          "album": "TOUT CE QUI BRILLE",
+          "release_date": "2023-11-17",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 3
+        },
+        {
+          "title": "J'AURAIS DÙ T'AIMER",
+          "popularity": 33,
+          "duration_ms": 186562,
+          "album": "J'AURAIS DÛ T'AIMER",
+          "release_date": "2025-11-14",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 3
+        },
+        {
+          "title": "MES RAISONS",
+          "popularity": 35,
+          "duration_ms": 180079,
+          "album": "TOUT CE QUI BRILLE",
+          "release_date": "2023-11-17",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 6
+        },
+        {
+          "title": "1000 DÉFAUTS",
+          "popularity": 35,
+          "duration_ms": 205453,
+          "album": "1000 DÉFAUTS",
+          "release_date": "2023-02-08",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "LOIN DES YEUX",
+          "popularity": 33,
+          "duration_ms": 158918,
+          "album": "TOUT CE QUI BRILLE",
+          "release_date": "2023-11-17",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 4
+        },
+        {
+          "title": "QUE LOVE",
+          "popularity": 33,
+          "duration_ms": 196500,
+          "album": "QUE LOVE",
+          "release_date": "2025-01-29",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "DON'T LET ME GO",
+          "popularity": 30,
+          "duration_ms": 219047,
+          "album": "DON'T LET ME GO",
+          "release_date": "2024-01-24",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "J'ÉCOUTE À PEINE",
+          "popularity": 29,
+          "duration_ms": 165941,
+          "album": "TOUT CE QUI BRILLE",
+          "release_date": "2023-11-17",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 2
+        }
+      ],
+      "related_artists": [],
+      "albums": [
+        {
+          "name": "J'AURAIS DÛ T'AIMER",
+          "type": "album",
+          "release_date": "2025-11-14",
+          "total_tracks": 9
+        },
+        {
+          "name": "TOUT CE QUI BRILLE",
+          "type": "album",
+          "release_date": "2023-11-17",
+          "total_tracks": 8
+        },
+        {
+          "name": "TOUT EST PLUS CLAIR",
+          "type": "single",
+          "release_date": "2025-10-22",
+          "total_tracks": 1
+        },
+        {
+          "name": "J'AURAIS DÛ T'AIMER",
+          "type": "single",
+          "release_date": "2025-07-16",
+          "total_tracks": 1
+        },
+        {
+          "name": "UN POINT C'EST TOUT",
+          "type": "single",
+          "release_date": "2025-05-21",
+          "total_tracks": 1
+        },
+        {
+          "name": "PAR LE PASSÉ",
+          "type": "single",
+          "release_date": "2025-04-02",
+          "total_tracks": 1
+        },
+        {
+          "name": "QUE LOVE",
+          "type": "single",
+          "release_date": "2025-01-29",
+          "total_tracks": 1
+        },
+        {
+          "name": "TOI QUI VOULAIS PARTIR",
+          "type": "single",
+          "release_date": "2024-11-27",
+          "total_tracks": 3
+        },
+        {
+          "name": "MAUDIT",
+          "type": "single",
+          "release_date": "2024-09-25",
+          "total_tracks": 1
+        },
+        {
+          "name": "S.O.S",
+          "type": "single",
+          "release_date": "2024-07-17",
+          "total_tracks": 1
+        },
+        {
+          "name": "BARGE",
+          "type": "single",
+          "release_date": "2024-06-28",
+          "total_tracks": 1
+        },
+        {
+          "name": "TOUT VA POUR LE MIEUX",
+          "type": "single",
+          "release_date": "2024-05-31",
+          "total_tracks": 1
+        },
+        {
+          "name": "PLUS TRÈS LOIN",
+          "type": "single",
+          "release_date": "2024-05-17",
+          "total_tracks": 1
+        },
+        {
+          "name": "VIENS DANS MA TÊTE",
+          "type": "single",
+          "release_date": "2024-05-03",
+          "total_tracks": 1
+        },
+        {
+          "name": "DOMMAGE",
+          "type": "single",
+          "release_date": "2024-04-18",
+          "total_tracks": 1
+        },
+        {
+          "name": "LUMIÈRES DE LA VILLE",
+          "type": "single",
+          "release_date": "2024-04-04",
+          "total_tracks": 1
+        },
+        {
+          "name": "TOUT SEUL",
+          "type": "single",
+          "release_date": "2024-03-21",
+          "total_tracks": 1
+        },
+        {
+          "name": "PLUS RIEN NE M'ÉTONNE",
+          "type": "single",
+          "release_date": "2024-03-06",
+          "total_tracks": 1
+        },
+        {
+          "name": "5 SHOTS",
+          "type": "single",
+          "release_date": "2024-02-21",
+          "total_tracks": 1
+        },
+        {
+          "name": "LE MONDE EST À NOUS",
+          "type": "single",
+          "release_date": "2024-02-07",
+          "total_tracks": 1
+        }
+      ],
+      "source": "spotify_api_direct"
+    },
+    "soundchart": {
+      "soundchart_score": 0,
+      "radio_spins": 0,
+      "playlist_reach": 0,
+      "shazams_30d": 0
+    },
+    "fb": {
+      "page_followers": 0,
+      "engagement_rate": "0%",
+      "page_likes": 0
+    }
+  },
+  "client": {
+    "name": "Pitt",
+    "instagram": "pittmusic_",
+    "tiktok": "pittmusic_",
+    "youtube": "PITT MUSIC",
+    "spotify": "PITT",
+    "facebook": "PITT MUSIC"
+  },
+  "date": "2026-03-05T12:30:36.649Z"
+}

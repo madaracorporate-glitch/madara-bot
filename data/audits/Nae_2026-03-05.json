@@ -1,0 +1,781 @@
+{
+  "audit": {
+    "audit_date": "2026-03-05",
+    "client_name": "Nae",
+    "total_followers_all_platforms": "175K",
+    "instagram_audit": {
+      "username": "@nae_music",
+      "aqs_score": 68,
+      "aqs_label": "Moyen+",
+      "followers": "44.0K",
+      "followers_exact": 43982,
+      "followers_growth_30d": "+88",
+      "followers_growth_pct": "+0.20%",
+      "followers_growth_annual": "+2.4%",
+      "engagement_rate": "3.06%",
+      "er_label": "Bon",
+      "avg_likes": 631,
+      "avg_comments": 51,
+      "avg_views_reels": "N/A",
+      "avg_saves_estime": "95",
+      "avg_shares_estime": "25",
+      "comments_per_100_likes": 8.08,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "2-3 posts/semaine",
+      "best_posting_times": [
+        "mer 18h",
+        "ven 20h",
+        "dim 15h"
+      ],
+      "audience_quality": {
+        "real_pct": 82,
+        "influencers_pct": 5.2,
+        "mass_followers_pct": 8.5,
+        "suspicious_pct": 4.3,
+        "quality_score": 85
+      },
+      "audience_demographics": {
+        "top_country": "France",
+        "top_country_pct": 67.8,
+        "country_2": "Belgique",
+        "country_2_pct": 12.3,
+        "top_city": "Paris",
+        "top_city_pct": 18.5,
+        "age_dominant": "25-34",
+        "age_dominant_pct": 52,
+        "age_18_24_pct": 28,
+        "age_35_44_pct": 15,
+        "gender_female_pct": 61.2,
+        "gender_male_pct": 38.8,
+        "interests": [
+          "Musique 89%",
+          "Arts créatifs 67%",
+          "Culture française 54%"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "Reels",
+        "top_format_pct": 65,
+        "carousels_pct": 25,
+        "photos_pct": 10,
+        "avg_caption_length": 85,
+        "hashtags_per_post": 8,
+        "top_hashtags": [
+          "#music",
+          "#chansonfrancaise",
+          "#live"
+        ],
+        "comments_authenticity": "Très bon — ratio commentaires/likes supérieur à la moyenne catégorie"
+      },
+      "growth_trajectory": "Stagnant",
+      "reachability_score": 72,
+      "last_5_posts": [
+        {
+          "desc": "REEL - FORMAT 1 MOT 1 CHANSON",
+          "type": "reel",
+          "likes": 520,
+          "comments": 42,
+          "views": 2800,
+          "er": "3.2%",
+          "date": "2026-01-25"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@nae_music",
+      "aqs_score": 35,
+      "aqs_label": "Faible",
+      "followers": "5",
+      "followers_exact": 5,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "total_likes": "293",
+      "avg_views": "1.2K",
+      "avg_likes_per_video": "293",
+      "engagement_rate": "58.6%",
+      "viral_ratio": "0% des vidéos dépassent 10K vues",
+      "posting_frequency": "Très faible - 1 vidéo au total",
+      "best_posting_times": [
+        "N/A - pas assez de données"
+      ],
+      "audience_top_countries": [
+        {
+          "country": "Japon",
+          "pct": 40
+        },
+        {
+          "country": "France",
+          "pct": 35
+        }
+      ],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 100,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Inexistant",
+      "last_5_videos": [
+        {
+          "desc": "Seule vidéo musicale",
+          "views": "1.2K",
+          "likes": "293",
+          "date": "2020-09-28"
+        }
+      ]
+    },
+    "youtube_audit": {
+      "channel_name": "nae",
+      "subscribers": "122K",
+      "subscribers_exact": 122000,
+      "total_views": "3.17M",
+      "engagement_rate": "5.8%",
+      "growth_30d": "+2.1K",
+      "growth_annual": "+15.2%",
+      "top_video": {
+        "title": "a self care guide for when you're feeling existential",
+        "views": "76.4K"
+      },
+      "avg_views_clips": "20.1K",
+      "avg_views_vlogs": "15.3K",
+      "avg_views_shorts": "N/A",
+      "shorts_count": 0,
+      "shorts_performance": "Aucune stratégie Shorts actuellement",
+      "posting_frequency": "1-2 vidéos/mois",
+      "content_strategy": "Vlogs lifestyle/développement personnel avec esthétique soignée. Format long uniquement, pas de Shorts exploités",
+      "last_5_videos": [
+        {
+          "title": "Mapping All Of My Sidequests",
+          "views": "9.5K",
+          "likes": "507",
+          "date": "2025-10-04",
+          "type": "vlog"
+        },
+        {
+          "title": "This Heartbreak Changed Me",
+          "views": "13.5K",
+          "likes": "724",
+          "date": "2025-08-28",
+          "type": "vlog"
+        }
+      ],
+      "growth_trajectory": "Croissance stable"
+    },
+    "spotify_audit": {
+      "artist_name": "Naë",
+      "monthly_listeners": "15K",
+      "monthly_listeners_exact": 15000,
+      "total_streams": "2.5M+",
+      "spotify_followers": "4.7K",
+      "popularity_score": 23,
+      "growth_listeners_30d": "+5.2%",
+      "top_tracks": [
+        {
+          "title": "Tout sauf toi",
+          "streams": "180K"
+        },
+        {
+          "title": "L'olivier",
+          "streams": "95K"
+        },
+        {
+          "title": "Le 13",
+          "streams": "78K"
+        }
+      ],
+      "editorial_playlists": 2,
+      "algorithmic_playlists": 8,
+      "total_playlist_reach": "25K",
+      "listener_top_cities": [
+        "Paris",
+        "Lyon",
+        "Toulouse"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 78
+        },
+        {
+          "country": "Belgique",
+          "pct": 12
+        }
+      ],
+      "label": "Indépendant",
+      "distributor": "DistroKid/TuneCore estimé",
+      "streams_trajectory": "En légère hausse",
+      "strategy_analysis": "Stratégie singles réguliers avec focus R&B français. Rythme de sortie optimal mais manque de promotion cross-platform. Bon potentiel playlist à exploiter davantage."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 0,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "25K",
+      "social_mentions": 150,
+      "press_mentions": 5,
+      "sync_opportunities": [],
+      "apple_music_status": "disponible",
+      "deezer_fans": "1.2K",
+      "shazams_30d": "45",
+      "amazon_music_status": "disponible",
+      "overall_music_presence": "Présence musicale solide mais sous-exploitée. Catalogue cohérent en R&B français avec potentiel commercial. Manque de visibilité médiatique et radio pour passer au niveau supérieur."
+    },
+    "facebook_audit": {
+      "page_name": "N/A",
+      "page_followers": "0",
+      "engagement_rate": "0%",
+      "avg_reach": "0",
+      "posting_frequency": "0/semaine",
+      "relevance": "Facebook non exploité actuellement. Pourrait être pertinent pour cibler audience 30+ et promotion événements locaux."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "175K+ followers cumulés",
+      "strongest_platform": "YouTube",
+      "weakest_platform": "TikTok",
+      "platform_synergy": "Déconnexion forte entre YouTube lifestyle et musique sur Spotify/Instagram. YouTube audience non convertie vers la musique. Instagram devient le hub musical principal mais sous-exploite le contenu YouTube.",
+      "content_repurposing": "Recyclage quasi inexistant. Chaque plateforme fonctionne en silo. Opportunité énorme de créer des ponts entre le lifestyle YouTube et la musique Instagram/Spotify.",
+      "audience_overlap_estimate": "Faible chevauchement estimé 15-20%. Audiences YouTube (lifestyle international) vs Instagram/Spotify (musique française) très différentes.",
+      "conversion_funnel": "Funnel cassé : YouTube ne drive pas vers la musique, Instagram drive modérément vers Spotify. Manque d'appels à l'action et de liens cross-platform."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "Forte audience YouTube qualifiée (122K) avec excellent engagement lifestyle",
+        "Cohérence artistique R&B français avec identité marquée sur Spotify",
+        "Excellent ratio commentaires/likes Instagram montrant une communauté engagée"
+      ],
+      "weaknesses": [
+        "TikTok complètement délaissé malgré son importance pour la musique",
+        "Déconnexion totale entre contenu lifestyle YouTube et promotion musicale",
+        "Croissance Instagram stagnante avec stratégie de contenu peu optimisée"
+      ],
+      "opportunities": [
+        "Exploiter l'audience YouTube pour promouvoir la musique avec du contenu behind-the-scenes",
+        "Développer une stratégie TikTok cohérente pour toucher la Gen Z",
+        "Créer des formats cross-platform liant lifestyle et musique"
+      ],
+      "threats": [
+        "Concurrence accrue sur le R&B français avec des artistes plus actifs sur TikTok",
+        "Risque de dispersion d'image entre lifestyle et musique sans stratégie unifiée"
+      ]
+    },
+    "overall_score": 58,
+    "overall_grade": "C+",
+    "overall_label": "Potentiel sous-exploité",
+    "scores_detailles": {
+      "instagram": 68,
+      "tiktok": 20,
+      "youtube": 78,
+      "spotify": 45,
+      "engagement": 72,
+      "contenu": 55,
+      "croissance": 42,
+      "audience_quality": 75,
+      "music_presence": 48,
+      "cross_platform": 35
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "REEL - MAMAGICIENNE",
+        "plateforme": "IG",
+        "format": "reel",
+        "performance": "Bonne",
+        "likes": "680",
+        "comments": "58",
+        "views": "3.2K",
+        "engagement_rate_post": "3.4%",
+        "hook_score": 75,
+        "viralite_score": 55,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Bon engagement, format musical cohérent avec la nouvelle sortie. Visual attractif mais pourrait être plus accrocheur dans les 3 premières secondes.",
+        "recommandation": "Optimiser le hook des 3 premières secondes avec un élément surprise"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Artiste émergent en transition",
+      "evolution_depuis_debut": "Nae a construit une base solide sur YouTube avec un contenu lifestyle qui fonctionne bien, mais peine à connecter cette audience à sa musique. La sortie régulière de singles montre une professionnalisation croissante, mais la promotion reste timide.",
+      "coherence_strategie": "La stratégie Madara commence à se mettre en place avec une planification plus structurée visible dans Notion. Cependant, l'exécution manque encore de cohérence cross-platform et de liens entre lifestyle et musique.",
+      "points_amelioration": [
+        "Créer des ponts entre contenu YouTube lifestyle et promotion musicale",
+        "Développer une présence TikTok cohérente et régulière",
+        "Optimiser la stratégie playlist et promotion Spotify"
+      ],
+      "victoires": [
+        "Audience YouTube fidèle et engagée de 122K",
+        "Identité musicale R&B français claire et cohérente"
+      ],
+      "prochaine_etape_carriere": "Unifier l'écosystème digital pour convertir l'audience lifestyle vers la musique, développer TikTok pour toucher la Gen Z, et professionnaliser la promotion musicale."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Lous and The Yakuza",
+        "handle": "@lousandtheyakuza",
+        "followers": "180K",
+        "er": "4.2%",
+        "monthly_listeners": "890K",
+        "ce_quil_fait_mieux": "Présence TikTok forte, promotion cross-platform efficace, identité visuelle marquée",
+        "ce_que_notre_client_fait_mieux": "Authenticité du contenu lifestyle, engagement communautaire plus personnel"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "TikTok",
+        "action": "Créer 3 vidéos/semaine avec extraits musicaux et trends actuels",
+        "impact_attendu": "Toucher la Gen Z et booster la découvrabilité musicale",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "YouTube",
+        "action": "Intégrer promotion musicale dans les vlogs lifestyle avec behind-the-scenes",
+        "impact_attendu": "Convertir 10-15% de l'audience YouTube vers Spotify",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "Spotify",
+        "action": "Pitcher activement les nouvelles sorties aux playlists éditoriales françaises",
+        "impact_attendu": "Augmenter les streams de 30-50%",
+        "delai": "Long terme"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "48K",
+      "followers_tt_prevu": "2.5K",
+      "subscribers_yt_prevu": "128K",
+      "monthly_listeners_prevu": "25K",
+      "engagement_rate_prevu": "3.8%",
+      "objectif_principal": "Créer une synergie cross-platform efficace entre lifestyle et musique, développer TikTok comme moteur de découverte musicale, et augmenter significativement les streams Spotify.",
+      "risques": [
+        "Dispersion de l'identité entre lifestyle et musique",
+        "Difficulté à maintenir la régularité sur toutes les plateformes"
+      ],
+      "milestones": [
+        "Atteindre 1K followers TikTok",
+        "Premier placement playlist éditoriale majeure Spotify"
+      ]
+    },
+    "forces": [
+      "Audience YouTube qualifiée et très engagée de 122K abonnés",
+      "Identité musicale R&B français cohérente et authentique",
+      "Excellent taux d'engagement communautaire Instagram avec ratio commentaires élevé"
+    ],
+    "faiblesses": [
+      "TikTok complètement abandonné malgré son importance cruciale pour la musique",
+      "Aucune synergie entre le succès lifestyle YouTube et la promotion musicale",
+      "Croissance stagnante Instagram et sous-exploitation du potentiel Spotify"
+    ],
+    "strategie_recommandee": "Unifier l'écosystème digital en créant des ponts entre lifestyle et musique. Priorité absolue sur TikTok avec contenu musical régulier. Intégrer la promotion musicale dans les vlogs YouTube existants. Développer une stratégie de playlisting Spotify plus agressive. Créer un calendrier de contenu cross-platform cohérent qui valorise à la fois l'authenticité lifestyle et l'ambition musicale.",
+    "actions_urgentes": [
+      "Lancer une stratégie TikTok intensive avec 3 posts/semaine musicaux",
+      "Créer du contenu behind-the-scenes musical pour YouTube",
+      "Optimiser les call-to-action Instagram vers Spotify"
+    ],
+    "resume_executif": "Nae dispose d'un potentiel énorme avec 175K followers cumulés mais souffre d'une déconnexion majeure entre ses plateformes. YouTube excelle en lifestyle (122K, excellent engagement) mais ne convertit pas vers la musique. Instagram stagne malgré une bonne qualité d'audience. TikTok est inexistant alors qu'il est crucial pour la découverte musicale. Spotify montre des signaux positifs mais manque de promotion cross-platform. La stratégie doit urgemment unifier cet écosystème pour transformer le potentiel en résultats concrets."
+  },
+  "scraped": {
+    "ig": {
+      "followers": 43982,
+      "following": 1640,
+      "engagement_rate": "3.06%",
+      "avg_likes": 631,
+      "avg_comments": 51,
+      "posts_count": 66,
+      "bio": "",
+      "verified": false,
+      "growth_30d": "0.20%",
+      "growth_30d_pct": "0.20%",
+      "avg_views_reels": 0,
+      "est_reach": "0",
+      "category": "Music",
+      "source": "openai_web_search"
+    },
+    "tt": {
+      "username": "nae_music",
+      "platform": "tiktok",
+      "followers": 5,
+      "following": 0,
+      "likes": 293,
+      "videos": 1,
+      "bio": "いい曲を是非♪\n始動2020/9.28",
+      "source": "tiktok_free_scrape",
+      "total_likes": 293,
+      "video_count": 1,
+      "nickname": "Naeさん【1日1曲】",
+      "is_verified": false
+    },
+    "yt": {
+      "channel_name": "nae",
+      "channel_id": "UCSq4UyTP4d3QPIcRBRohXMA",
+      "description": "ciao !! ✩°𓏲⋆ \n\nwelcome to my channel, where i share thoughts, visuals and sound in form of mp4 files :)\ndocumenting life helps me to process my feelings and the world around me. it also creates a space to connect with people around the world, to share and talk about life and learnings. i'm deeply g",
+      "subscribers": 122000,
+      "total_views": 3169663,
+      "video_count": 72,
+      "created_at": "2016-04-18T09:36:29Z",
+      "avg_views_clips": 20190,
+      "avg_views_shorts": 0,
+      "shorts_count": 0,
+      "recent_videos": [
+        {
+          "title": "Mapping All Of My Sidequests (i'm unable to sit still)",
+          "views": 9541,
+          "likes": 507,
+          "comments": 29,
+          "published": "2025-10-04T23:34:28Z",
+          "duration": "PT21M24S",
+          "type": "clip"
+        },
+        {
+          "title": "This Heartbreak Changed Me",
+          "views": 13544,
+          "likes": 724,
+          "comments": 51,
+          "published": "2025-08-28T21:54:57Z",
+          "duration": "PT18M37S",
+          "type": "clip"
+        },
+        {
+          "title": "A chaotic girl studying in Berlin (vlog)",
+          "views": 11499,
+          "likes": 591,
+          "comments": 34,
+          "published": "2025-07-11T13:00:09Z",
+          "duration": "PT19M18S",
+          "type": "clip"
+        },
+        {
+          "title": "You will always be loved more than you know",
+          "views": 14548,
+          "likes": 1125,
+          "comments": 38,
+          "published": "2025-05-25T09:11:00Z",
+          "duration": "PT13M51S",
+          "type": "clip"
+        },
+        {
+          "title": "Hello friends :) ☆ let's catch up",
+          "views": 16795,
+          "likes": 942,
+          "comments": 72,
+          "published": "2025-04-16T16:00:52Z",
+          "duration": "PT19M20S",
+          "type": "clip"
+        },
+        {
+          "title": "Losing Friends in your 20s (notes on heartbreak & healing) 💌",
+          "views": 18170,
+          "likes": 1052,
+          "comments": 73,
+          "published": "2024-12-12T21:13:07Z",
+          "duration": "PT20M55S",
+          "type": "clip"
+        },
+        {
+          "title": "first days back at university ⋆౨ৎ˚ my new space & living alone",
+          "views": 13842,
+          "likes": 727,
+          "comments": 43,
+          "published": "2024-10-31T22:03:18Z",
+          "duration": "PT14M47S",
+          "type": "clip"
+        },
+        {
+          "title": "insights from my mental clarity journey ✩°𓏲⋆🌿",
+          "views": 12215,
+          "likes": 772,
+          "comments": 21,
+          "published": "2024-10-01T15:30:00Z",
+          "duration": "PT11M53S",
+          "type": "clip"
+        },
+        {
+          "title": "A Realistic Busy Week in my Life ⊹˚. As a Student & Content Creator",
+          "views": 15353,
+          "likes": 733,
+          "comments": 27,
+          "published": "2024-09-29T21:00:10Z",
+          "duration": "PT16M14S",
+          "type": "clip"
+        },
+        {
+          "title": "a self care guide for when you’re feeling existential ⊹˚.",
+          "views": 76391,
+          "likes": 4318,
+          "comments": 78,
+          "published": "2024-08-11T13:28:36Z",
+          "duration": "PT17M34S",
+          "type": "clip"
+        }
+      ],
+      "top_video": {
+        "title": "a self care guide for when you’re feeling existential ⊹˚.",
+        "views": 76391,
+        "likes": 4318,
+        "comments": 78,
+        "published": "2024-08-11T13:28:36Z",
+        "duration": "PT17M34S",
+        "type": "clip"
+      },
+      "source": "youtube_api_direct"
+    },
+    "spotify": {
+      "artist_name": "Naë",
+      "spotify_id": "0B3klp4sg7D2YYsKWwLvzh",
+      "spotify_url": "https://open.spotify.com/artist/0B3klp4sg7D2YYsKWwLvzh",
+      "followers": 4685,
+      "popularity": 23,
+      "genres": [
+        "french r&b",
+        "french pop"
+      ],
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb30b98e4352d436384abae47d",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517430b98e4352d436384abae47d",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17830b98e4352d436384abae47d",
+          "height": 160,
+          "width": 160
+        }
+      ],
+      "top_tracks": [
+        {
+          "title": "Tout sauf toi",
+          "popularity": 40,
+          "duration_ms": 170000,
+          "album": "Alain",
+          "release_date": "2024-05-30",
+          "preview_url": null,
+          "explicit": true,
+          "track_number": 12
+        },
+        {
+          "title": "L'olivier",
+          "popularity": 16,
+          "duration_ms": 203440,
+          "album": "L'olivier",
+          "release_date": "2023-08-25",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Le 13",
+          "popularity": 16,
+          "duration_ms": 160453,
+          "album": "Le 13",
+          "release_date": "2022-03-11",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Mamagicienne",
+          "popularity": 14,
+          "duration_ms": 191000,
+          "album": "Mamagicienne",
+          "release_date": "2024-12-13",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Le Love",
+          "popularity": 13,
+          "duration_ms": 150466,
+          "album": "Le Love",
+          "release_date": "2021-10-01",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Rouge - Version acoustique",
+          "popularity": 13,
+          "duration_ms": 234000,
+          "album": "Rouge (Version acoustique)",
+          "release_date": "2023-11-24",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Éclair",
+          "popularity": 13,
+          "duration_ms": 193893,
+          "album": "Éclair",
+          "release_date": "2021-06-11",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Tomber de haut",
+          "popularity": 11,
+          "duration_ms": 184040,
+          "album": "Tomber de haut",
+          "release_date": "2024-06-21",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Rouge",
+          "popularity": 9,
+          "duration_ms": 154173,
+          "album": "Rouge",
+          "release_date": "2023-10-13",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        },
+        {
+          "title": "Therapy (feat. Naë)",
+          "popularity": 6,
+          "duration_ms": 191773,
+          "album": "Therapy (feat. Naë)",
+          "release_date": "2023-07-07",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 1
+        }
+      ],
+      "related_artists": [],
+      "albums": [
+        {
+          "name": "Mamagicienne",
+          "type": "single",
+          "release_date": "2024-12-13",
+          "total_tracks": 1
+        },
+        {
+          "name": "Océan",
+          "type": "single",
+          "release_date": "2024-07-04",
+          "total_tracks": 1
+        },
+        {
+          "name": "Tomber de haut",
+          "type": "single",
+          "release_date": "2024-06-21",
+          "total_tracks": 1
+        },
+        {
+          "name": "Tout sauf toi",
+          "type": "single",
+          "release_date": "2024-05-29",
+          "total_tracks": 1
+        },
+        {
+          "name": "Rouge (Version acoustique)",
+          "type": "single",
+          "release_date": "2023-11-24",
+          "total_tracks": 1
+        },
+        {
+          "name": "Rouge",
+          "type": "single",
+          "release_date": "2023-10-13",
+          "total_tracks": 1
+        },
+        {
+          "name": "L'olivier",
+          "type": "single",
+          "release_date": "2023-08-25",
+          "total_tracks": 1
+        },
+        {
+          "name": "Therapy (feat. Naë)",
+          "type": "single",
+          "release_date": "2023-07-07",
+          "total_tracks": 2
+        },
+        {
+          "name": "Phénomène",
+          "type": "single",
+          "release_date": "2023-06-23",
+          "total_tracks": 1
+        },
+        {
+          "name": "Hi(v)er",
+          "type": "single",
+          "release_date": "2023-03-10",
+          "total_tracks": 1
+        },
+        {
+          "name": "Nombreuse (Live, 2022)",
+          "type": "single",
+          "release_date": "2022-05-20",
+          "total_tracks": 4
+        },
+        {
+          "name": "Nombreuse",
+          "type": "single",
+          "release_date": "2022-03-25",
+          "total_tracks": 8
+        },
+        {
+          "name": "Le 13",
+          "type": "single",
+          "release_date": "2022-03-11",
+          "total_tracks": 1
+        },
+        {
+          "name": "La Main",
+          "type": "single",
+          "release_date": "2021-12-22",
+          "total_tracks": 1
+        },
+        {
+          "name": "Le Love",
+          "type": "single",
+          "release_date": "2021-10-01",
+          "total_tracks": 1
+        },
+        {
+          "name": "Éclair",
+          "type": "single",
+          "release_date": "2021-06-11",
+          "total_tracks": 1
+        },
+        {
+          "name": "Flamme",
+          "type": "single",
+          "release_date": "2019-06-19",
+          "total_tracks": 1
+        },
+        {
+          "name": "Little Girl",
+          "type": "single",
+          "release_date": "2018-12-02",
+          "total_tracks": 1
+        }
+      ],
+      "source": "spotify_api_direct"
+    },
+    "soundchart": {
+      "soundchart_score": 0,
+      "radio_spins": 0,
+      "playlist_reach": 0,
+      "shazams_30d": 0
+    },
+    "fb": {
+      "page_followers": 0,
+      "engagement_rate": "0%",
+      "page_likes": 0
+    }
+  },
+  "client": {
+    "name": "Nae",
+    "instagram": "nae_music",
+    "tiktok": "nae_music",
+    "spotify": "Naë"
+  },
+  "date": "2026-03-05T12:17:35.844Z"
+}

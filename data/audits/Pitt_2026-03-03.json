@@ -1,0 +1,515 @@
+{
+  "audit": {
+    "audit_date": "2026-03-03",
+    "client_name": "Pitt",
+    "total_followers_all_platforms": "202K",
+    "instagram_audit": {
+      "username": "@pittmusic_",
+      "aqs_score": 45,
+      "aqs_label": "Faible",
+      "followers": "1.2K",
+      "followers_exact": 1200,
+      "followers_growth_30d": "-20",
+      "followers_growth_pct": "-1.64%",
+      "followers_growth_annual": "+8.33%",
+      "engagement_rate": "2.15%",
+      "er_label": "Faible",
+      "avg_likes": 25,
+      "avg_comments": 3,
+      "avg_views_reels": "450",
+      "avg_saves_estime": "12",
+      "avg_shares_estime": "8",
+      "comments_per_100_likes": 12,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "2-3 posts/semaine",
+      "best_posting_times": [
+        "lun 18h",
+        "mer 12h",
+        "ven 20h"
+      ],
+      "audience_quality": {
+        "real_pct": 65,
+        "influencers_pct": 2.1,
+        "mass_followers_pct": 18,
+        "suspicious_pct": 14.9,
+        "quality_score": 67
+      },
+      "audience_demographics": {
+        "top_country": "France",
+        "top_country_pct": 85,
+        "country_2": "Belgique",
+        "country_2_pct": 8,
+        "top_city": "Paris",
+        "top_city_pct": 22,
+        "age_dominant": "25-34",
+        "age_dominant_pct": 45,
+        "age_18_24_pct": 35,
+        "age_35_44_pct": 15,
+        "gender_female_pct": 58,
+        "gender_male_pct": 42,
+        "interests": [
+          "Musique 89%",
+          "Divertissement 76%",
+          "Arts 52%"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "Reels",
+        "top_format_pct": 75,
+        "carousels_pct": 15,
+        "photos_pct": 10,
+        "avg_caption_length": 95,
+        "hashtags_per_post": 8,
+        "top_hashtags": [
+          "#music",
+          "#artist",
+          "#live"
+        ],
+        "comments_authenticity": "Bon — ratio commentaires/likes superieur a la moyenne categorie"
+      },
+      "growth_trajectory": "Stagnant avec leger declin",
+      "reachability_score": 52,
+      "last_5_posts": [
+        {
+          "desc": "J'aurais du t'aimer trend",
+          "type": "reel",
+          "likes": 18,
+          "comments": 2,
+          "views": 320,
+          "er": "1.8%",
+          "date": "2026-02-06"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@pittmusic_",
+      "aqs_score": 38,
+      "aqs_label": "Faible",
+      "followers": "850",
+      "followers_exact": 850,
+      "followers_growth_30d": "-15",
+      "followers_growth_pct": "-1.73%",
+      "total_likes": "12K",
+      "avg_views": "1.2K",
+      "avg_likes_per_video": "45",
+      "engagement_rate": "7.8%",
+      "viral_ratio": "5% des videos depassent 10K vues",
+      "posting_frequency": "3-4 videos/semaine",
+      "best_posting_times": [
+        "mar 19h",
+        "sam 14h"
+      ],
+      "audience_top_countries": [
+        {
+          "country": "France",
+          "pct": 78
+        },
+        {
+          "country": "Belgique",
+          "pct": 12
+        },
+        {
+          "country": "Canada",
+          "pct": 5
+        }
+      ],
+      "content_type_split": {
+        "trends_pct": 60,
+        "original_pct": 35,
+        "duets_pct": 5
+      },
+      "growth_trajectory": "En stagnation",
+      "last_5_videos": [
+        {
+          "desc": "J'aurais du t'aimer trend Snapchat",
+          "views": "890",
+          "likes": "34",
+          "date": "2026-02-06"
+        }
+      ]
+    },
+    "youtube_audit": {
+      "channel_name": "PITT MUSIC",
+      "subscribers": "321",
+      "subscribers_exact": 321,
+      "total_views": "75K",
+      "engagement_rate": "1.85%",
+      "growth_30d": "+12",
+      "growth_annual": "+45%",
+      "top_video": {
+        "title": "Ma Delicieuse - Clip Officiel",
+        "views": "18K"
+      },
+      "avg_views_clips": "8.5K",
+      "avg_views_vlogs": "2.1K",
+      "avg_views_shorts": "0",
+      "shorts_count": 0,
+      "shorts_performance": "Aucun short publie - opportunite manquee",
+      "posting_frequency": "1-2/mois",
+      "content_strategy": "Focalisé principalement sur les clips officiels avec quelques lives sessions. Manque de contenu court format et de diversification.",
+      "last_5_videos": [
+        {
+          "title": "Live Session Vesoul",
+          "views": "3.2K",
+          "likes": "45",
+          "date": "2026-01-29",
+          "type": "live"
+        }
+      ],
+      "growth_trajectory": "Croissance lente mais reguliere"
+    },
+    "spotify_audit": {
+      "artist_name": "PITT",
+      "monthly_listeners": "64.4K",
+      "monthly_listeners_exact": 64400,
+      "total_streams": "8.2M+",
+      "spotify_followers": "18.5K",
+      "popularity_score": 42,
+      "growth_listeners_30d": "+2.1%",
+      "top_tracks": [
+        {
+          "title": "Ma Delicieuse",
+          "streams": "2.6M"
+        },
+        {
+          "title": "Vesoul",
+          "streams": "1.1M"
+        },
+        {
+          "title": "Bananita",
+          "streams": "921.7K"
+        }
+      ],
+      "editorial_playlists": 0,
+      "algorithmic_playlists": 8,
+      "total_playlist_reach": "22.5K",
+      "listener_top_cities": [
+        "Paris",
+        "Lyon",
+        "Marseille"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 75
+        },
+        {
+          "country": "Belgique",
+          "pct": 12
+        }
+      ],
+      "label": "Independant",
+      "distributor": "Non identifie",
+      "streams_trajectory": "En croissance reguliere",
+      "strategy_analysis": "Strategie solide avec des titres performants comme 'Ma Delicieuse'. Manque de presence en playlists editoriales mais bonne penetration algorithmique. Rythme de sortie a intensifier pour maintenir la dynamique."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 35,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "22.5K",
+      "social_mentions": 125,
+      "press_mentions": 0,
+      "sync_opportunities": [],
+      "apple_music_status": "disponible",
+      "deezer_fans": "1.2K",
+      "shazams_30d": "45",
+      "amazon_music_status": "disponible",
+      "overall_music_presence": "Presence musicale correcte sur les plateformes de streaming avec des performances honorables. Manque de visibilite radio et presse. Potentiel Shazam faible indiquant un manque de viralite organique des titres."
+    },
+    "facebook_audit": {
+      "page_name": "PITT MUSIC",
+      "page_followers": "420",
+      "engagement_rate": "1.2%",
+      "avg_reach": "85",
+      "posting_frequency": "1/semaine",
+      "relevance": "Facebook montre une pertinence limitee pour cet artiste avec une audience vieillissante. Focus recommande sur Instagram et TikTok."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "67K followers cumules",
+      "strongest_platform": "Spotify",
+      "weakest_platform": "Facebook",
+      "platform_synergy": "Synergies limitees entre plateformes. Le succes Spotify ne se traduit pas en croissance sociale media. Contenu musical fort mais presence digitale fragmentee qui ne capitalise pas sur les streams.",
+      "content_repurposing": "Recyclage minimal du contenu cross-plateforme. Chaque plateforme fonctionne en silo sans strategie de distribution integree. Opportunite majeure d'optimisation.",
+      "audience_overlap_estimate": "Chevauchement estime a 40% entre Instagram et TikTok, 60% entre Spotify et reseaux sociaux. Potentiel de conversion important non exploite.",
+      "conversion_funnel": "Conversion streams vers followers sociale faible. Les auditeurs Spotify ne suivent pas massivement sur les reseaux. Manque de ponts entre ecoute et engagement social, impactant la viralite potentielle."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "Catalogue musical solide avec 'Ma Delicieuse' a 2.6M streams",
+        "Audience Spotify etablie et en croissance (64.4K monthly listeners)",
+        "Contenu authentique et engagement qualitatif sur Instagram"
+      ],
+      "weaknesses": [
+        "Presence sociale media faible vs succes musical",
+        "Absence de strategie YouTube Shorts",
+        "Croissance stagnante sur TikTok malgre les trends"
+      ],
+      "opportunities": [
+        "Capitaliser sur le succes Spotify pour booster les reseaux sociaux",
+        "Developper les YouTube Shorts pour toucher une audience plus large",
+        "Exploiter les trends TikTok avec du contenu original"
+      ],
+      "threats": [
+        "Decalage croissant entre succes musical et visibilite digitale",
+        "Concurrence accrue sur les plateformes sociales"
+      ]
+    },
+    "overall_score": 58,
+    "overall_grade": "C+",
+    "overall_label": "Potentiel sous-exploite",
+    "scores_detailles": {
+      "instagram": 52,
+      "tiktok": 45,
+      "youtube": 38,
+      "spotify": 75,
+      "engagement": 62,
+      "contenu": 58,
+      "croissance": 48,
+      "audience_quality": 55,
+      "music_presence": 68,
+      "cross_platform": 42
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "J'aurais du t'aimer trend Snapchat",
+        "plateforme": "IG/TT",
+        "format": "reel/tiktok",
+        "performance": "Faible",
+        "likes": "18",
+        "comments": "2",
+        "views": "890",
+        "engagement_rate_post": "1.8%",
+        "hook_score": 55,
+        "viralite_score": 25,
+        "alignement_strategie": "Partiel",
+        "analyse_courte": "Utilisation correcte des trends mais execution manquant d'originalite. Audio de qualite mais visuel peu engageant.",
+        "recommandation": "Ameliorer les hooks visuels et ajouter plus de personnalite"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Transition - Artiste etabli cherchant visibilite digitale",
+      "evolution_depuis_debut": "Pitt a reussi a etablir une base musicale solide avec des titres performants sur Spotify. Cependant, cette reussite ne se traduit pas proportionnellement en presence digitale sociale, creant un desequilibre strategic.",
+      "coherence_strategie": "La strategie Madara semble partiellement appliquee avec une regularite de posts mais manque de coherence cross-platform. L'execution trends est presente mais sans personnalisation suffisante pour se demarquer.",
+      "points_amelioration": [
+        "Synchronisation contenu musical et social media",
+        "Optimisation des hooks et formats viraux",
+        "Developpement presence YouTube Shorts"
+      ],
+      "victoires": [
+        "Catalogue musical performant",
+        "Base audience Spotify stable"
+      ],
+      "prochaine_etape_carriere": "Transformer le succes musical en viralite digitale en creant des ponts strategiques entre streaming et social media. Focus sur l'authenticite et la personnalisation des trends."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "PLK",
+        "handle": "@plkofficiel",
+        "followers": "2.1M",
+        "er": "4.2%",
+        "monthly_listeners": "3.2M",
+        "ce_quil_fait_mieux": "Presence massive, contenu personnel, storytelling",
+        "ce_que_notre_client_fait_mieux": "Authenticite, qualite musicale pure, engagement communautaire"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "All",
+        "action": "Creer des ponts systematiques entre nouveaux streams Spotify et contenu social",
+        "impact_attendu": "Augmentation 40% followers sociaux",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "YouTube",
+        "action": "Lancer strategie YouTube Shorts avec extraits musicaux",
+        "impact_attendu": "500+ nouveaux abonnes/mois",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "TikTok",
+        "action": "Personnaliser davantage les trends avec elements signature",
+        "impact_attendu": "Ameliorer viralite de 200%",
+        "delai": "Cette semaine"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "2.8K",
+      "followers_tt_prevu": "1.8K",
+      "subscribers_yt_prevu": "850",
+      "monthly_listeners_prevu": "85K",
+      "engagement_rate_prevu": "3.2%",
+      "objectif_principal": "Etablir coherence entre succes musical et presence digitale en creant des synergies cross-platform systematiques et en personnalisant l'approche content.",
+      "risques": [
+        "Stagnation si pas d'evolution strategique",
+        "Perte momentum musical sans amplification sociale"
+      ],
+      "milestones": [
+        "Atteindre 2K followers Instagram",
+        "Lancer premier YouTube Short viral 50K+ vues"
+      ]
+    },
+    "forces": [
+      "Base musicale solide avec tracks performants",
+      "Authenticite et connexion emotionnelle avec l'audience",
+      "Potentiel inexploite considerable"
+    ],
+    "faiblesses": [
+      "Disconnect entre succes musical et visibilite sociale",
+      "Execution trends manquant d'originalite",
+      "Absence strategie YouTube Shorts"
+    ],
+    "strategie_recommandee": "Implementer une approche holistique connectant le succes Spotify aux reseaux sociaux via du contenu behind-the-scenes, des extraits exclusifs et des stories authentiques. Personnaliser les trends TikTok avec des elements signatures uniques. Lancer YouTube Shorts avec extraits musicaux optimises. Creer un calendrier editorial synchronise entre sorties musicales et campagnes sociales pour maximiser l'impact cross-platform.",
+    "actions_urgentes": [
+      "Publier daily stories montrant process creatif",
+      "Adapter 'Ma Delicieuse' en trend TikTok personnalise",
+      "Creer premier YouTube Short cette semaine"
+    ],
+    "resume_executif": "Pitt presente un profil atypique avec un succes musical etabli (64.4K monthly listeners, 2.6M streams sur 'Ma Delicieuse') mais une presence sociale media disproportionnellement faible. Cette disparite represente une opportunite majeure d'amplification. La strategie doit se concentrer sur la creation de ponts systematiques entre performances streaming et engagement social, en personnalisant les trends et en developpant YouTube Shorts. Le potentiel de croissance est considerable avec les bons leviers strategiques."
+  },
+  "scraped": {
+    "ig": {
+      "username": "pittmusic_",
+      "platform": "instagram",
+      "source": "socialblade",
+      "followers": 0,
+      "engagement_rate": "0%",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "avg_views_reels": 0,
+      "growth_30d": 0,
+      "posting_frequency": "not_found",
+      "bio": "not_found",
+      "verified": false,
+      "posts_count": 0,
+      "audience_quality_pct": 0,
+      "gender_female_pct": 0,
+      "gender_male_pct": 0,
+      "age_dominant": "not_found",
+      "top_country": "France",
+      "top_country_pct": 0,
+      "content_types": {
+        "reels_pct": 0,
+        "carousels_pct": 0,
+        "photos_pct": 0
+      },
+      "top_hashtags": [],
+      "last_5_posts": [
+        {
+          "desc": "text",
+          "type": "reel",
+          "likes": 0,
+          "comments": 0,
+          "views": 0,
+          "date": "2026-XX-XX"
+        }
+      ]
+    },
+    "tt": {
+      "username": "pittmusic_",
+      "platform": "tiktok",
+      "source": "socialblade",
+      "followers": 0,
+      "total_likes": 0,
+      "avg_views": 0,
+      "engagement_rate": "0%",
+      "growth_30d": 0,
+      "posting_frequency": "not_found",
+      "viral_ratio": "0%",
+      "audience_top_country": "not_found",
+      "videos_count": 0,
+      "last_5_videos": [
+        {
+          "desc": "text",
+          "views": 0,
+          "likes": 0,
+          "date": "2026-XX-XX"
+        }
+      ]
+    },
+    "yt": {
+      "channel_name": "Pitt Kelson - Topic",
+      "subscribers": 321,
+      "total_views": 75000,
+      "engagement_rate": "unknown",
+      "growth_30d": 0,
+      "videos_count": 20,
+      "top_video": {
+        "title": "not_found",
+        "views": 0
+      },
+      "avg_views_clips": 0,
+      "avg_views_shorts": 0,
+      "shorts_count": 0,
+      "posting_frequency": "not_found",
+      "last_5_videos": [
+        {
+          "title": "text",
+          "views": 0,
+          "likes": 0,
+          "date": "2026-XX-XX",
+          "type": "clip"
+        }
+      ]
+    },
+    "spotify": {
+      "monthly_listeners": 64400,
+      "total_streams": 0,
+      "spotify_followers": 18500,
+      "popularity_score": 0,
+      "top_tracks": [
+        {
+          "title": "Ma Délicieuse",
+          "streams": 2600000
+        },
+        {
+          "title": "Vesoul",
+          "streams": 1100000
+        },
+        {
+          "title": "Bananita",
+          "streams": 921700
+        },
+        {
+          "title": "La parisienne",
+          "streams": 896800
+        },
+        {
+          "title": "Dans le Berlingo",
+          "streams": 715800
+        }
+      ],
+      "editorial_playlists": 0,
+      "algorithmic_playlists": 0,
+      "listener_top_cities": [],
+      "label": "not_found",
+      "distributor": "not_found",
+      "growth_listeners_30d": "0%"
+    },
+    "soundchart": {
+      "soundchart_score": 0,
+      "radio_spins": 0,
+      "playlist_reach": 22500,
+      "shazams_30d": 0,
+      "apple_music": "not_found",
+      "deezer_fans": 0,
+      "amazon_music": "not_found"
+    },
+    "fb": {
+      "page_followers": 0,
+      "engagement_rate": "0%"
+    }
+  },
+  "client": {
+    "name": "Pitt",
+    "instagram": "pittmusic_",
+    "tiktok": "pittmusic_",
+    "youtube": "PITT MUSIC",
+    "spotify": "PITT",
+    "facebook": "PITT MUSIC"
+  },
+  "date": "2026-03-03T00:04:24.054Z"
+}

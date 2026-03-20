@@ -1,0 +1,14 @@
+Date comptable;Date opération;Libellé;Référence;Complément;Type opération;Catégorie;Sous-catégorie;Débit;Crédit
+15/01/2026;15/01/2026;VIREMENT RECU - CLIENT ALPHA;VIR20260115001;Paiement facture 2026-001;Virement reçu;Revenus;Prestations de service;;5000,00
+20/01/2026;20/01/2026;PRLV URSSAF;PRLV20260120;Cotisations sociales T1 2026;Prélèvement;Charges sociales;URSSAF;1250,00;
+22/01/2026;22/01/2026;CB AMAZON WEB SERVICES;CB20260122;Hébergement serveurs;Carte bancaire;Informatique;Cloud;89,99;
+25/01/2026;25/01/2026;VIREMENT RECU - SACEM;VIR20260125;Droits d'auteur Q4 2025;Virement reçu;Revenus;Droits d'auteur;;3200,00
+01/02/2026;01/02/2026;PRLV LOYER BUREAU;PRLV20260201;Loyer bureau Paris 11e;Prélèvement;Charges locatives;Loyer;1800,00;
+05/02/2026;05/02/2026;CB SPOTIFY FOR ARTISTS;CB20260205;Abonnement promotion;Carte bancaire;Marketing;Publicité;29,99;
+10/02/2026;10/02/2026;VIREMENT RECU - CLIENT BETA;VIR20260210;Community management fev;Virement reçu;Revenus;Prestations de service;;3500,00
+15/02/2026;15/02/2026;CB CANVA PRO;CB20260215;Abonnement design;Carte bancaire;Informatique;Logiciels;12,99;
+20/02/2026;20/02/2026;PRLV ASSURANCE PRO;PRLV20260220;Assurance RC Pro annuelle;Prélèvement;Assurances;RC Professionnelle;450,00;
+25/02/2026;25/02/2026;VIREMENT RECU - DISTROKID;VIR20260225;Royalties streaming fev;Virement reçu;Revenus;Streaming;;890,50
+01/03/2026;01/03/2026;PRLV LOYER BUREAU;PRLV20260301;Loyer bureau Paris 11e mars;Prélèvement;Charges locatives;Loyer;1800,00;
+03/03/2026;03/03/2026;CB META ADS;CB20260303;Campagne Instagram mars;Carte bancaire;Marketing;Publicité;250,00;
+04/03/2026;04/03/2026;VIREMENT RECU - CONCERT BATACLAN;VIR20260304;Cachet concert 28/02;Virement reçu;Revenus;Concerts;;7500,00

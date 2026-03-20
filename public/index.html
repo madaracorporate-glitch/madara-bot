@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <title>MADARA — Command Center</title>
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0a0a0f">
+
+    <!-- iOS PWA (Add to Home Screen) -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="MADARA">
+    <link rel="apple-touch-icon" href="/assets/pwa/icon-192.png">
+
+    <!-- iOS Splash Screens -->
+    <link rel="apple-touch-startup-image" href="/assets/pwa/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3)">
+    <link rel="apple-touch-startup-image" href="/assets/pwa/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)">
+    <link rel="apple-touch-startup-image" href="/assets/pwa/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3)">
+    <link rel="apple-touch-startup-image" href="/assets/pwa/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20260306v36">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3"></script>
+</head>
+<body>
+    <!-- Touch ID Auth Overlay -->
+    <div class="auth-overlay" id="authOverlay">
+        <div class="auth-character-bg">
+            <img src="assets/madara-character-nobg.png" alt="" class="auth-character-img" />
+            <div class="auth-character-glow"></div>
+        </div>
+        <div class="auth-card">
+            <div class="auth-logo-wrap">
+                <img src="assets/madara-logo-violet.png" alt="Madara" class="auth-logo-img" />
+            </div>
+            <h2>Madara Access</h2>
+            <p>Section protegee — Authentification biometrique requise</p>
+            <button class="auth-btn" id="authButton" onclick="authenticateAdmin()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 10v4M7.5 15.5c0-2.5 1.5-5 4.5-5s4.5 2.5 4.5 5"/><path d="M5 12.5c0-3.5 2.5-7 7-7s7 3.5 7 7"/></svg>
+                Verifier avec Touch ID
+            </button>
+            <button class="auth-btn-secondary" onclick="closeAuthOverlay()">&#8592; Retour</button>
+            <div class="auth-status" id="authStatus"></div>
+        </div>
+    </div>
+
+    <!-- Context Auth Overlay -->
+    <!-- PIN overlay disabled -->
+
+    <button class="sidebar-expand" id="sidebarExpand" onclick="toggleSidebar()" title="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Basculer theme clair/sombre">🌙</button>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo">
+            <div class="logo-mark">
+                <img src="assets/madara-logo-white.png" alt="Madara" class="sidebar-logo-img" />
+            </div>
+            <div class="logo-text">
+                <h2>MADARA</h2>
+                <span class="logo-sub">COMMAND CENTER</span>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" title="Rabattre le menu">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+        </div>
+
+        <nav>
+            <div class="nav-section-label">PRINCIPAL</div>
+            <a href="#" data-page="dashboard" class="nav-link active">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" data-page="clients" class="nav-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span>Accompagnement</span>
+            </a>
+            <a href="#" data-page="ia-comptable" class="nav-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 2h16a2 2 0 012 2v16a2 2 0 01-2 2H4a2 2 0 01-2-2V4a2 2 0 012-2z"/><path d="M8 10h8M8 14h5"/><circle cx="16" cy="16" r="2"/></svg>
+                <span>IA Comptable</span>
+                <span class="nav-badge" style="background:rgba(255,159,10,0.15);color:#ff9f0a">NEW</span>
+            </a>
+            <a href="#" data-page="outils" class="nav-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                <span>Outils</span>
+            </a>
+
+            <div class="nav-section-label nav-admin-label">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                ADMINISTRATION
+            </div>
+            <a href="#" data-page="facturation" class="nav-link nav-admin" data-admin="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span>Facturation</span>
+            </a>
+            <a href="#" data-page="comptes" class="nav-link nav-admin" data-admin="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="3"/><path d="M1 10h22"/></svg>
+                <span>Comptes bancaires</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="ctx-cards" id="contextSwitch">
+                <button class="ctx-card active" data-ctx="madara">
+                    <div class="ctx-card-icon madara">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <div class="ctx-card-info">
+                        <span class="ctx-card-name">MADARA</span>
+                        <span class="ctx-card-sub">Qonto · SARL</span>
+                    </div>
+                    <span class="ctx-card-active-dot madara"></span>
+                </button>
+                <button class="ctx-card" data-ctx="nzt">
+                    <div class="ctx-card-icon nzt">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <div class="ctx-card-info">
+                        <span class="ctx-card-name">NZT</span>
+                        <span class="ctx-card-sub">Qonto · SAS</span>
+                    </div>
+                    <span class="ctx-card-active-dot nzt"></span>
+                </button>
+                <button class="ctx-card" data-ctx="formations">
+                    <div class="ctx-card-icon formations">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="3"/><path d="M1 10h22"/></svg>
+                    </div>
+                    <div class="ctx-card-info">
+                        <span class="ctx-card-name">FORMATIONS</span>
+                        <span class="ctx-card-sub">BNP · SARL</span>
+                    </div>
+                    <span class="ctx-card-active-dot formations"></span>
+                </button>
+                <button class="ctx-card" data-ctx="perso">
+                    <div class="ctx-card-icon perso">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="ctx-card-info">
+                        <span class="ctx-card-name">PERSO</span>
+                        <span class="ctx-card-sub">BNP · Personnel</span>
+                    </div>
+                    <span class="ctx-card-active-dot perso"></span>
+                </button>
+            </div>
+            <div class="org-info" id="orgInfo">
+                <strong>MADARA COMMUNITY</strong>
+                <small>SARL — Paris 75008</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+    <div class="ambient-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="main-scroll">
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </button>
+            <h1 id="pageTitle">Dashboard</h1>
+            <div class="topbar-center">
+                <div class="global-search" id="globalSearch">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    <input type="text" id="globalSearchInput" placeholder="Rechercher..." onkeyup="handleGlobalSearch(event)" />
+                    <kbd>⌘K</kbd>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <button class="topbar-icon-btn" id="notifBtn" onclick="toggleNotifPanel()" title="Notifications">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    <span class="notif-dot" id="notifDot"></span>
+                </button>
+                <div class="connection-indicator" id="connectionIndicator">
+                    <span class="pulse-dot"></span>
+                    <span id="apiStatus">Connexion...</span>
+                </div>
+                <div class="context-badge" id="contextBadge">
+                    <img src="assets/madara-logo-violet.png" alt="" class="ctx-badge-avatar" />
+                    <span>MADARA</span>
+                </div>
+            </div>
+            <!-- Notification Panel -->
+            <div class="notif-panel" id="notifPanel" style="display:none">
+                <div class="notif-header">
+                    <span>Notifications</span>
+                    <button onclick="clearNotifs()">Tout lire</button>
+                </div>
+                <div class="notif-list" id="notifList">
+                    <div class="notif-empty">Aucune notification</div>
+                </div>
+            </div>
+        </header>
+        <div class="content" id="content"></div>
+    </div><!-- /.main-scroll -->
+    </main>
+
+    <!-- Floating Agent Master Chat -->
+    <div class="agent-fab" id="agentFab" onclick="toggleAgentChat()">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        <span class="agent-fab-pulse"></span>
+    </div>
+    <div class="agent-chat-panel" id="agentChatPanel">
+        <div class="agent-chat-header">
+            <div class="agent-chat-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                Agent Master
+            </div>
+            <button class="agent-chat-close" onclick="toggleAgentChat()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <div class="agent-chat-messages" id="agentMessages">
+            <div class="agent-msg agent-msg-bot">
+                <div class="agent-msg-avatar">M</div>
+                <div class="agent-msg-bubble">Salut Madara ! Je suis ton Agent Master. Pose-moi une question sur tes artistes, tes finances, ou demande-moi une analyse.</div>
+            </div>
+        </div>
+        <div class="agent-chat-input">
+            <input type="text" id="agentInput" placeholder="Demande quelque chose..." onkeydown="if(event.key==='Enter')sendAgentMessage()">
+            <button onclick="sendAgentMessage()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Scroll to top button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" onclick="(document.querySelector('.main-scroll')||document.querySelector('.main')).scrollTo({top:0,behavior:'smooth'})" title="Retour en haut">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="app.js?v=20260306v36"></script>
+</body>
+</html>

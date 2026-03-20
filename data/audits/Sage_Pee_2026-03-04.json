@@ -1,0 +1,791 @@
+{
+  "audit": {
+    "audit_date": "2026-03-04",
+    "client_name": "Sage Pee",
+    "total_followers_all_platforms": "4.7K",
+    "instagram_audit": {
+      "username": "@sagepee",
+      "aqs_score": 35,
+      "aqs_label": "Faible",
+      "followers": "0",
+      "followers_exact": 0,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "followers_growth_annual": "0%",
+      "engagement_rate": "0%",
+      "er_label": "Aucun",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "avg_views_reels": "0",
+      "avg_saves_estime": "0",
+      "avg_shares_estime": "0",
+      "comments_per_100_likes": 0,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "0 posts/semaine",
+      "best_posting_times": [
+        "N/A",
+        "N/A",
+        "N/A"
+      ],
+      "audience_quality": {
+        "real_pct": 0,
+        "influencers_pct": 0,
+        "mass_followers_pct": 0,
+        "suspicious_pct": 0,
+        "quality_score": 0
+      },
+      "audience_demographics": {
+        "top_country": "N/A",
+        "top_country_pct": 0,
+        "country_2": "N/A",
+        "country_2_pct": 0,
+        "top_city": "N/A",
+        "top_city_pct": 0,
+        "age_dominant": "N/A",
+        "age_dominant_pct": 0,
+        "age_18_24_pct": 0,
+        "age_35_44_pct": 0,
+        "gender_female_pct": 0,
+        "gender_male_pct": 0,
+        "interests": [
+          "N/A"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "N/A",
+        "top_format_pct": 0,
+        "carousels_pct": 0,
+        "photos_pct": 0,
+        "avg_caption_length": 0,
+        "hashtags_per_post": 0,
+        "top_hashtags": [
+          "N/A"
+        ],
+        "comments_authenticity": "Compte non actif"
+      },
+      "growth_trajectory": "Inexistant",
+      "reachability_score": 0,
+      "last_5_posts": [
+        {
+          "desc": "Aucun post",
+          "type": "N/A",
+          "likes": 0,
+          "comments": 0,
+          "views": 0,
+          "er": "0%",
+          "date": "N/A"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@sagepee",
+      "aqs_score": 35,
+      "aqs_label": "Faible",
+      "followers": "0",
+      "followers_exact": 0,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "total_likes": "0",
+      "avg_views": "0",
+      "avg_likes_per_video": "0",
+      "engagement_rate": "0%",
+      "viral_ratio": "0% des videos depassent 100K vues",
+      "posting_frequency": "0 videos/semaine",
+      "best_posting_times": [
+        "N/A",
+        "N/A"
+      ],
+      "audience_top_countries": [
+        {
+          "country": "N/A",
+          "pct": 0
+        }
+      ],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 0,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Inexistant",
+      "last_5_videos": [
+        {
+          "desc": "Aucune video",
+          "views": "0",
+          "likes": "0",
+          "date": "N/A"
+        }
+      ]
+    },
+    "youtube_audit": {
+      "channel_name": "Sage Pee",
+      "subscribers": "1.45K",
+      "subscribers_exact": 1450,
+      "total_views": "227,979",
+      "engagement_rate": "2.89%",
+      "growth_30d": "+15",
+      "growth_annual": "+5.2%",
+      "top_video": {
+        "title": "La chute des anges",
+        "views": "62,202"
+      },
+      "avg_views_clips": "23,441",
+      "avg_views_vlogs": "N/A",
+      "avg_views_shorts": "731",
+      "shorts_count": 4,
+      "shorts_performance": "Performance faible avec 731 vues moyennes contre 23K pour les clips",
+      "posting_frequency": "1-2/mois",
+      "content_strategy": "Focus sur clips musicaux officiels avec quelques shorts promotionnels. Stratégie cohérente mais fréquence insuffisante",
+      "last_5_videos": [
+        {
+          "title": "Il faut attaquer, se défendre",
+          "views": "831",
+          "likes": "2",
+          "date": "2025-12-04",
+          "type": "short"
+        },
+        {
+          "title": "Une seule vie sacrifiée",
+          "views": "1,947",
+          "likes": "21",
+          "date": "2025-12-01",
+          "type": "short"
+        },
+        {
+          "title": "Sous les projecteurs",
+          "views": "49",
+          "likes": "6",
+          "date": "2025-01-18",
+          "type": "short"
+        },
+        {
+          "title": "Sous les projecteurs",
+          "views": "12,555",
+          "likes": "221",
+          "date": "2025-01-10",
+          "type": "clip"
+        },
+        {
+          "title": "La chute des anges",
+          "views": "97",
+          "likes": "9",
+          "date": "2024-12-28",
+          "type": "short"
+        }
+      ],
+      "growth_trajectory": "Croissance lente mais régulière"
+    },
+    "spotify_audit": {
+      "artist_name": "Sage Pee",
+      "monthly_listeners": "N/A estimé 8K",
+      "monthly_listeners_exact": 8000,
+      "total_streams": "500K+ estimé",
+      "spotify_followers": "3,248",
+      "popularity_score": 13,
+      "growth_listeners_30d": "N/A",
+      "top_tracks": [
+        {
+          "title": "Distant",
+          "streams": "25"
+        },
+        {
+          "title": "Sans le Sou",
+          "streams": "17"
+        },
+        {
+          "title": "Peur d'être seul",
+          "streams": "14"
+        }
+      ],
+      "editorial_playlists": 0,
+      "algorithmic_playlists": 0,
+      "total_playlist_reach": "Faible",
+      "listener_top_cities": [
+        "Paris estimé",
+        "Lyon estimé",
+        "Marseille estimé"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 80
+        },
+        {
+          "country": "Belgique",
+          "pct": 5
+        }
+      ],
+      "label": "Indépendant",
+      "distributor": "Non spécifié",
+      "streams_trajectory": "Stagnant",
+      "strategy_analysis": "Catalogue solide avec 2 albums mais faible popularité (13/100). Sortie récente 'EN VOGUE' en janvier 2025 montre une activité continue. Besoin urgent de playlist pitching et promotion."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 0,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "0",
+      "social_mentions": 0,
+      "press_mentions": 0,
+      "sync_opportunities": [],
+      "apple_music_status": "disponible",
+      "deezer_fans": "N/A",
+      "shazams_30d": "0",
+      "amazon_music_status": "disponible",
+      "overall_music_presence": "Présence musicale limitée aux plateformes de streaming sans impact radio, presse ou sync. L'artiste reste dans l'ombre malgré un catalogue de qualité en français R&B/Rap."
+    },
+    "facebook_audit": {
+      "page_name": "Non identifiée",
+      "page_followers": "0",
+      "engagement_rate": "0%",
+      "avg_reach": "0",
+      "posting_frequency": "0/semaine",
+      "relevance": "Facebook n'est pas pertinent pour Sage Pee, artiste rap/R&B visant une audience jeune. TikTok et Instagram sont prioritaires."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "4.7K followers cumulés",
+      "strongest_platform": "Spotify",
+      "weakest_platform": "Instagram/TikTok",
+      "platform_synergy": "Forte déconnexion entre plateformes. YouTube active avec contenu musical mais IG/TikTok inexistants. Pas de synergie cross-platform actuellement.",
+      "content_repurposing": "Aucun recyclage de contenu détecté. Les clips YouTube ne sont pas adaptés en formats courts pour IG/TikTok, perdant un potentiel viral énorme.",
+      "audience_overlap_estimate": "Overlap probable de 70% entre YouTube et Spotify, mais pas de cross-pollination vers les réseaux sociaux.",
+      "conversion_funnel": "Funnel cassé : pas de conversion des streams vers followers sociaux. L'artiste perd des opportunités de fidélisation et d'engagement communautaire."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "Catalogue musical solide avec style défini (French R&B/Rap)",
+        "Qualité artistique reconnue sur YouTube (62K vues best video)",
+        "Régularité de sortie musicale (nouvel album EN VOGUE 2025)"
+      ],
+      "weaknesses": [
+        "Absence totale sur Instagram et TikTok",
+        "Faible engagement social malgré qualité musicale",
+        "Pas de stratégie de promotion digitale visible"
+      ],
+      "opportunities": [
+        "Potentiel viral énorme avec adaptation clips en format court",
+        "Marché français R&B en croissance",
+        "Audience YouTube convertible en communauté sociale"
+      ],
+      "threats": [
+        "Concurrence forte sur streaming sans différenciation sociale",
+        "Invisibilité totale auprès des 18-25 ans"
+      ]
+    },
+    "overall_score": 42,
+    "overall_grade": "D+",
+    "overall_label": "Présence musicale sans impact digital",
+    "scores_detailles": {
+      "instagram": 0,
+      "tiktok": 0,
+      "youtube": 65,
+      "spotify": 45,
+      "engagement": 25,
+      "contenu": 70,
+      "croissance": 35,
+      "audience_quality": 60,
+      "music_presence": 55,
+      "cross_platform": 15
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "Il faut attaquer, se défendre",
+        "plateforme": "YT",
+        "format": "short",
+        "performance": "Faible",
+        "likes": "2",
+        "comments": "0",
+        "views": "831",
+        "engagement_rate_post": "0.24%",
+        "hook_score": 60,
+        "viralite_score": 20,
+        "alignement_strategie": "Partiel",
+        "analyse_courte": "Short promotionnel pour nouveau titre mais performance décevante. Manque d'accroche visuelle.",
+        "recommandation": "Créer versions IG Reels et TikTok avec hooks plus forts"
+      },
+      {
+        "titre": "Sous les projecteurs clip",
+        "plateforme": "YT",
+        "format": "clip",
+        "performance": "Bonne",
+        "likes": "221",
+        "comments": "31",
+        "views": "12555",
+        "engagement_rate_post": "2.01%",
+        "hook_score": 75,
+        "viralite_score": 65,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Meilleure performance récente, bon engagement. Clip professionnel qui marche.",
+        "recommandation": "Découper en extraits courts pour autres plateformes"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Artiste musical établi mais socialement invisible",
+      "evolution_depuis_debut": "Sage Pee a construit un catalogue solide depuis 2018 avec un style défini French R&B/Rap. YouTube fonctionne correctement mais l'artiste n'a jamais investi les réseaux sociaux, créant un gap générationnel critique.",
+      "coherence_strategie": "La stratégie Madara de 3 mois est cruciale - 31 posts planifiés sur Notion montrent une volonté de rattrapage. Cependant, l'exécution semble en retard avec comptes IG/TikTok toujours inactifs.",
+      "points_amelioration": [
+        "Activation urgente Instagram et TikTok",
+        "Adaptation contenu YouTube en formats courts",
+        "Stratégie hashtags et trends TikTok"
+      ],
+      "victoires": [
+        "Catalogue musical cohérent et professionnel",
+        "62K vues sur 'La chute des anges' prouvent l'intérêt"
+      ],
+      "prochaine_etape_carriere": "Devenir visible sur les plateformes sociales pour toucher la Gen Z et convertir sa qualité musicale en communauté engagée."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Lomepal",
+        "handle": "@lomepal",
+        "followers": "400K",
+        "er": "2.8%",
+        "monthly_listeners": "1.2M",
+        "ce_quil_fait_mieux": "Présence sociale massive, storytelling Instagram",
+        "ce_que_notre_client_fait_mieux": "Style plus authentique, moins commercial"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "IG",
+        "action": "Activer compte et publier 3 posts cette semaine",
+        "impact_attendu": "Création présence de base",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "TT",
+        "action": "Découper meilleurs clips YouTube en TikToks 30s",
+        "impact_attendu": "Reach jeune audience",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "YT",
+        "action": "Augmenter fréquence shorts à 2/semaine",
+        "impact_attendu": "Boost algorithme YouTube",
+        "delai": "Ce mois"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "5K",
+      "followers_tt_prevu": "15K",
+      "subscribers_yt_prevu": "2K",
+      "monthly_listeners_prevu": "15K",
+      "engagement_rate_prevu": "3.5%",
+      "objectif_principal": "Créer une présence sociale cohérente avec la qualité musicale existante. Objectif 20K followers combinés en 3 mois.",
+      "risques": [
+        "Retard dans activation comptes",
+        "Concurrence algorithmes saturés"
+      ],
+      "milestones": [
+        "1K followers IG mois 1",
+        "Viral TikTok 100K+ vues mois 2"
+      ]
+    },
+    "forces": [
+      "Qualité musicale et artistique établie",
+      "Chaîne YouTube avec communauté fidèle",
+      "Style défini et authentique"
+    ],
+    "faiblesses": [
+      "Absence totale réseaux sociaux",
+      "Pas de stratégie de promotion digitale",
+      "Déconnexion avec audience jeune"
+    ],
+    "strategie_recommandee": "Activation d'urgence d'Instagram et TikTok avec recyclage intelligent du contenu YouTube existant. Créer 2-3 formats courts par semaine en exploitant les meilleurs moments des clips. Développer storytelling personnel et behind-the-scenes pour créer proximité. Utiliser les sorties musicales comme catalyseurs de croissance sociale avec teasers et challenges.",
+    "actions_urgentes": [
+      "Publier 5 premiers posts Instagram cette semaine",
+      "Créer 3 TikToks à partir des clips YouTube",
+      "Définir ligne éditoriale et planning de publication"
+    ],
+    "resume_executif": "Sage Pee présente un paradoxe : qualité musicale avérée (3.2K followers Spotify, 62K vues top YouTube) mais invisibilité sociale totale (0 followers IG/TikTok). L'accompagnement Madara arrive au moment crucial pour combler ce gap générationnel. Avec 31 posts planifiés et une stratégie de rattrapage, l'artiste peut exploiter son potentiel existant. L'urgence est l'activation immédiate des comptes sociaux et l'adaptation du contenu musical en formats viraux. Objectif réaliste : 20K followers combinés en 3 mois."
+  },
+  "scraped": {
+    "ig": {
+      "followers": 0,
+      "following": 0,
+      "engagement_rate": "0%",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "posts_count": 0,
+      "bio": "",
+      "verified": false,
+      "growth_30d": "0",
+      "growth_30d_pct": "0%",
+      "avg_views_reels": 0,
+      "est_reach": "0",
+      "category": "",
+      "source": "openai_web_search"
+    },
+    "tt": {
+      "followers": 0,
+      "following": 0,
+      "total_likes": 0,
+      "avg_views": 0,
+      "avg_likes": 0,
+      "engagement_rate": "0%",
+      "videos_count": 0,
+      "growth_30d": "0",
+      "growth_30d_pct": "0%",
+      "bio": "",
+      "verified": false,
+      "source": "openai_web_search"
+    },
+    "yt": {
+      "channel_name": "Sage Pee",
+      "channel_id": "UCuU0pwoB4tDUz6BI9JM5OBA",
+      "description": "À travers ses multiples facettes, Sage Pee incarne un artiste à la poursuite d’un idéal.\nIl est sincère, connecté au monde mais demeure imperturbable.\nSon art est toujours pointilleux, profond et un soupçon nonchalant. Il transcende les étiquettes pour offrir un propos humain et intemporel.\nAvec lui",
+      "subscribers": 1450,
+      "total_views": 227979,
+      "video_count": 12,
+      "created_at": "2015-04-07T23:59:48Z",
+      "avg_views_clips": 23441,
+      "avg_views_shorts": 731,
+      "shorts_count": 4,
+      "recent_videos": [
+        {
+          "title": "Il faut attaquer, se défendre, de vendredi à vendredi - \"Prier ne suffit pas\" OUT (💽EN VOGUE) #rapfr",
+          "views": 831,
+          "likes": 2,
+          "comments": 0,
+          "published": "2025-12-04T19:15:58Z",
+          "duration": "PT34S",
+          "type": "short"
+        },
+        {
+          "title": "Une seule vie sacrifiée suffit pour bénir la lignée. \"La vie d'un homme\" OUT (💽EN VOGUE) #rapfr",
+          "views": 1947,
+          "likes": 21,
+          "comments": 0,
+          "published": "2025-12-01T15:05:08Z",
+          "duration": "PT29S",
+          "type": "short"
+        },
+        {
+          "title": "\" Sous les projecteurs \" par Sage Pee #rap #rapfrancais #rapfr",
+          "views": 49,
+          "likes": 6,
+          "comments": 0,
+          "published": "2025-01-18T11:43:41Z",
+          "duration": "PT35S",
+          "type": "short"
+        },
+        {
+          "title": "Sage Pee - \" Sous les projecteurs \"",
+          "views": 12555,
+          "likes": 221,
+          "comments": 31,
+          "published": "2025-01-10T16:01:03Z",
+          "duration": "PT3M58S",
+          "type": "clip"
+        },
+        {
+          "title": "\" La chute des anges \" par Sage Pee #musique #rapfr #rapfrancais",
+          "views": 97,
+          "likes": 9,
+          "comments": 0,
+          "published": "2024-12-28T12:33:04Z",
+          "duration": "PT15S",
+          "type": "short"
+        },
+        {
+          "title": "Sage Pee - \" La chute des anges \"",
+          "views": 62202,
+          "likes": 444,
+          "comments": 39,
+          "published": "2024-12-19T17:00:31Z",
+          "duration": "PT2M50S",
+          "type": "clip"
+        },
+        {
+          "title": "Sage Pee - \" Convoi \" (Avec Steve Allen)",
+          "views": 8393,
+          "likes": 305,
+          "comments": 19,
+          "published": "2020-12-23T17:21:07Z",
+          "duration": "PT4M3S",
+          "type": "clip"
+        },
+        {
+          "title": "Sage Pee - \" Les gyrophares \"",
+          "views": 8549,
+          "likes": 330,
+          "comments": 20,
+          "published": "2020-10-22T15:00:03Z",
+          "duration": "PT4M29S",
+          "type": "clip"
+        },
+        {
+          "title": "Sage Pee - \" Clan \"",
+          "views": 36394,
+          "likes": 485,
+          "comments": 37,
+          "published": "2019-04-07T18:00:03Z",
+          "duration": "PT2M11S",
+          "type": "clip"
+        },
+        {
+          "title": "Sage Pee - \" Les gars de la chanson \" (Audio)",
+          "views": 12552,
+          "likes": 248,
+          "comments": 7,
+          "published": "2019-02-25T12:20:29Z",
+          "duration": "PT2M27S",
+          "type": "clip"
+        }
+      ],
+      "top_video": {
+        "title": "Sage Pee - \" La chute des anges \"",
+        "views": 62202,
+        "likes": 444,
+        "comments": 39,
+        "published": "2024-12-19T17:00:31Z",
+        "duration": "PT2M50S",
+        "type": "clip"
+      },
+      "source": "youtube_api_direct"
+    },
+    "spotify": {
+      "artist_name": "Sage Pee",
+      "spotify_id": "6hkah6kDDj8tNuV4OJYvGG",
+      "spotify_url": "https://open.spotify.com/artist/6hkah6kDDj8tNuV4OJYvGG",
+      "followers": 3248,
+      "popularity": 13,
+      "genres": [
+        "french r&b",
+        "french rap"
+      ],
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb0f58a52ddf244b4d9156b41d",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051740f58a52ddf244b4d9156b41d",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1780f58a52ddf244b4d9156b41d",
+          "height": 160,
+          "width": 160
+        }
+      ],
+      "top_tracks": [
+        {
+          "title": "Distant",
+          "popularity": 25,
+          "duration_ms": 180645,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 7
+        },
+        {
+          "title": "Sans le Sou",
+          "popularity": 17,
+          "duration_ms": 196759,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 10
+        },
+        {
+          "title": "Peur d'être seul",
+          "popularity": 14,
+          "duration_ms": 219447,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": true,
+          "track_number": 8
+        },
+        {
+          "title": "Prier ne suffit pas",
+          "popularity": 9,
+          "duration_ms": 236975,
+          "album": "EN VOGUE",
+          "release_date": "2025-01-24",
+          "preview_url": null,
+          "explicit": true,
+          "track_number": 4
+        },
+        {
+          "title": "La chute des anges",
+          "popularity": 6,
+          "duration_ms": 170242,
+          "album": "EN VOGUE",
+          "release_date": "2025-01-24",
+          "preview_url": null,
+          "explicit": true,
+          "track_number": 2
+        },
+        {
+          "title": "Sous les projecteurs",
+          "popularity": 6,
+          "duration_ms": 214060,
+          "album": "EN VOGUE",
+          "release_date": "2025-01-24",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 3
+        },
+        {
+          "title": "Les Gyrophares",
+          "popularity": 6,
+          "duration_ms": 216585,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": true,
+          "track_number": 3
+        },
+        {
+          "title": "Mourir Jeune",
+          "popularity": 6,
+          "duration_ms": 179073,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 6
+        },
+        {
+          "title": "Vers la Lumière",
+          "popularity": 6,
+          "duration_ms": 179765,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 2
+        },
+        {
+          "title": "Pas Besoin",
+          "popularity": 5,
+          "duration_ms": 169315,
+          "album": "Distant",
+          "release_date": "2021-01-15",
+          "preview_url": null,
+          "explicit": false,
+          "track_number": 11
+        }
+      ],
+      "related_artists": [],
+      "albums": [
+        {
+          "name": "EN VOGUE",
+          "type": "album",
+          "release_date": "2025-01-24",
+          "total_tracks": 9
+        },
+        {
+          "name": "Distant",
+          "type": "album",
+          "release_date": "2021-01-15",
+          "total_tracks": 12
+        },
+        {
+          "name": "Sous les projecteurs",
+          "type": "single",
+          "release_date": "2025-01-10",
+          "total_tracks": 1
+        },
+        {
+          "name": "La chute des anges",
+          "type": "single",
+          "release_date": "2024-12-19",
+          "total_tracks": 1
+        },
+        {
+          "name": "Ensemble",
+          "type": "single",
+          "release_date": "2023-02-15",
+          "total_tracks": 1
+        },
+        {
+          "name": "Miroir Miroir",
+          "type": "single",
+          "release_date": "2021-12-20",
+          "total_tracks": 1
+        },
+        {
+          "name": "Convoi",
+          "type": "single",
+          "release_date": "2020-11-24",
+          "total_tracks": 1
+        },
+        {
+          "name": "Les Gyrophares",
+          "type": "single",
+          "release_date": "2020-10-18",
+          "total_tracks": 1
+        },
+        {
+          "name": "On aura le mauve",
+          "type": "single",
+          "release_date": "2019-04-01",
+          "total_tracks": 1
+        },
+        {
+          "name": "Mon groove",
+          "type": "single",
+          "release_date": "2019-04-01",
+          "total_tracks": 1
+        },
+        {
+          "name": "Les gars de la chanson",
+          "type": "single",
+          "release_date": "2019-04-01",
+          "total_tracks": 1
+        },
+        {
+          "name": "Glamour",
+          "type": "single",
+          "release_date": "2019-04-01",
+          "total_tracks": 1
+        },
+        {
+          "name": "Comme un con",
+          "type": "single",
+          "release_date": "2019-04-01",
+          "total_tracks": 1
+        },
+        {
+          "name": "Clan Codes Cash",
+          "type": "single",
+          "release_date": "2018-12-05",
+          "total_tracks": 3
+        },
+        {
+          "name": "Si Un Negro a Des Ailes",
+          "type": "single",
+          "release_date": "2018-05-19",
+          "total_tracks": 1
+        }
+      ],
+      "source": "spotify_api_direct"
+    },
+    "soundchart": {
+      "soundchart_score": 0,
+      "radio_spins": 0,
+      "playlist_reach": 0,
+      "shazams_30d": 0
+    },
+    "fb": {
+      "page_followers": 0,
+      "engagement_rate": "0%",
+      "page_likes": 0
+    }
+  },
+  "client": {
+    "name": "Sage Pee",
+    "instagram": "sagepee",
+    "tiktok": "sagepee"
+  },
+  "date": "2026-03-04T18:24:36.405Z"
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "@PITTMUSIC_",
+    "displayName": "Pitt",
+    "status": "Actif",
+    "poste": "Artiste",
+    "lieu": "Paris",
+    "instagram": "pittmusic_",
+    "tiktok": "pittmusic_",
+    "youtube": "PITT MUSIC",
+    "spotify": "PITT",
+    "spotifyId": "49ofPLQXico2N1N13l0h8m",
+    "facebook": "PITT MUSIC",
+    "start_date": "2025-12-15",
+    "end_date": "2026-03-15",
+    "notionUrl": "https://www.notion.so/2e0847b5bf8d801eaf6df43732e39d4e",
+    "notionPageId": "2e0847b5bf8d801eaf6df43732e39d4e",
+    "services": ["Planning editorial", "Audit RS", "Strategie digitale", "Suivi hebdo"],
+    "brief": "Accompagnement 3 mois : structurer son evolution artistique et digitale. Objectifs : algorithmes, image RS, promotion musique/concerts/merch, augmenter streams et engagement.",
+    "databases": {
+      "planification": "PLANIFICATION STRATEGIQUE",
+      "contenu": "CONTENU RS",
+      "annexe": "ANNEXE - UTILE"
+    }
+  },
+  {
+    "name": "@NAE_MUSIC",
+    "displayName": "Nae",
+    "status": "Actif",
+    "poste": "Artiste",
+    "lieu": "Paris",
+    "instagram": "nae_music",
+    "tiktok": "nae_music",
+    "spotify": "Naë",
+    "spotifyId": "0B3klp4sg7D2YYsKWwLvzh",
+    "start_date": "2025-12-15",
+    "end_date": "2026-03-15",
+    "notionUrl": "https://www.notion.so/2d9847b5bf8d808e94c1d68461b2f140",
+    "notionPageId": "2d9847b5bf8d808e94c1d68461b2f140",
+    "services": ["Planning editorial", "Audit RS", "Strategie digitale", "Suivi hebdo"],
+    "brief": "Accompagnement 3 mois : structurer son evolution artistique et digitale. Objectifs : algorithmes, image RS, promotion musique/concerts/merch, augmenter streams et engagement.",
+    "databases": {
+      "planification": "PLANIFICATION STRATEGIQUE",
+      "contenu": "CONTENU RS",
+      "annexe": "ANNEXE - UTILE"
+    }
+  },
+  {
+    "name": "PAOLO",
+    "displayName": "Paolo",
+    "status": "Actif",
+    "poste": "Artiste",
+    "lieu": null,
+    "instagram": "paolo",
+    "tiktok": "paolo",
+    "spotify": "Paolo.",
+    "spotifyId": "1UrkKlrHZfYlz4vhXeDRF4",
+    "start_date": "2026-01-06",
+    "end_date": "2026-04-06",
+    "notionUrl": "https://www.notion.so/2a9847b5bf8d8037926de3dc6d0a3daa",
+    "notionPageId": "2a9847b5bf8d8037926de3dc6d0a3daa",
+    "services": ["Planning editorial", "Audit RS", "Strategie digitale", "Suivi hebdo"],
+    "brief": "Accompagnement 3 mois : structurer son evolution artistique et digitale. Objectifs : algorithmes, image RS, promotion musique/concerts/merch, augmenter streams et engagement.",
+    "databases": {
+      "planification": "PLANIFICATION STRATEGIQUE",
+      "contenu": "CONTENU RS",
+      "annexe": "ANNEXE - UTILE"
+    }
+  },
+  {
+    "name": "SAGE PEE",
+    "displayName": "Sage Pee",
+    "status": "Actif",
+    "poste": "Artiste",
+    "lieu": null,
+    "instagram": "pee.magnum",
+    "tiktok": "sagepee",
+    "spotify": "Sage Pee",
+    "spotifyId": "6hkah6kDDj8tNuV4OJYvGG",
+    "start_date": "2026-01-06",
+    "end_date": "2026-04-06",
+    "notionUrl": "https://www.notion.so/281847b5bf8d8067b0d0fd4349c51489",
+    "notionPageId": "281847b5bf8d8067b0d0fd4349c51489",
+    "services": ["Planning editorial", "Audit RS", "Strategie digitale", "Suivi hebdo"],
+    "brief": "Accompagnement 3 mois : structurer son evolution artistique et digitale. Objectifs : algorithmes, image RS, promotion musique/concerts/merch, augmenter streams et engagement.",
+    "databases": {
+      "planification": "PLANIFICATION STRATEGIQUE",
+      "contenu": "CONTENU RS",
+      "annexe": "ANNEXE - UTILE"
+    }
+  },
+  {
+    "name": "ZINEB",
+    "displayName": "Zineb",
+    "status": "Actif",
+    "poste": "Artiste",
+    "lieu": null,
+    "instagram": "zineb",
+    "tiktok": "zineb",
+    "start_date": "2026-01-20",
+    "end_date": "2026-04-20",
+    "notionUrl": "https://www.notion.so/311847b5bf8d804db21eddbbdffba77e",
+    "notionPageId": "311847b5bf8d804db21eddbbdffba77e",
+    "services": ["Planning editorial", "Audit RS", "Strategie digitale", "Suivi hebdo"],
+    "brief": "Accompagnement 3 mois : structurer son evolution artistique et digitale. Objectifs : algorithmes, image RS, promotion musique/concerts/merch, augmenter streams et engagement.",
+    "databases": {
+      "planification": "PLANIFICATION STRATEGIQUE",
+      "contenu": "CONTENU RS",
+      "annexe": "ANNEXE - UTILE"
+    }
+  }
+]

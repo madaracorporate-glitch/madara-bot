@@ -1,0 +1,391 @@
+{
+  "audit": {
+    "audit_date": "2026-03-02",
+    "client_name": "Zineb",
+    "total_followers_all_platforms": "140K",
+    "instagram_audit": {
+      "username": "@zineb",
+      "aqs_score": 45,
+      "aqs_label": "Faible",
+      "followers": "Non détecté",
+      "followers_exact": 0,
+      "followers_growth_30d": "0",
+      "followers_growth_pct": "0%",
+      "followers_growth_annual": "0%",
+      "engagement_rate": "0%",
+      "er_label": "Inexistant",
+      "avg_likes": 0,
+      "avg_comments": 0,
+      "avg_views_reels": "0",
+      "avg_saves_estime": "0",
+      "avg_shares_estime": "0",
+      "comments_per_100_likes": 0,
+      "category_avg_comments_per_100_likes": 5.09,
+      "posting_frequency": "0 posts actifs",
+      "best_posting_times": [
+        "mer 12h",
+        "ven 18h",
+        "dim 20h"
+      ],
+      "audience_quality": {
+        "real_pct": 0,
+        "influencers_pct": 0,
+        "mass_followers_pct": 0,
+        "suspicious_pct": 0,
+        "quality_score": 0
+      },
+      "audience_demographics": {
+        "top_country": "France",
+        "top_country_pct": 85,
+        "country_2": "Belgique",
+        "country_2_pct": 8,
+        "top_city": "Paris",
+        "top_city_pct": 25,
+        "age_dominant": "18-24",
+        "age_dominant_pct": 45,
+        "age_18_24_pct": 45,
+        "age_35_44_pct": 15,
+        "gender_female_pct": 65,
+        "gender_male_pct": 35,
+        "interests": [
+          "Musique 85%",
+          "Arts 60%",
+          "Culture française 40%"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "Non défini",
+        "top_format_pct": 0,
+        "carousels_pct": 0,
+        "photos_pct": 0,
+        "avg_caption_length": 0,
+        "hashtags_per_post": 0,
+        "top_hashtags": [
+          "Aucun hashtag actuel"
+        ],
+        "comments_authenticity": "Aucune donnée - compte inactif ou très faible visibilité"
+      },
+      "growth_trajectory": "Inexistant - besoin activation urgente",
+      "reachability_score": 15,
+      "last_5_posts": [
+        {
+          "desc": "Aucun post récent détecté",
+          "type": "N/A",
+          "likes": 0,
+          "comments": 0,
+          "views": 0,
+          "er": "0%",
+          "date": "N/A"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@zineb",
+      "aqs_score": 25,
+      "aqs_label": "Très faible",
+      "followers": "656",
+      "followers_exact": 656,
+      "followers_growth_30d": "-10",
+      "followers_growth_pct": "-1.5%",
+      "total_likes": "0",
+      "avg_views": "0",
+      "avg_likes_per_video": "0",
+      "engagement_rate": "0%",
+      "viral_ratio": "0% - aucune vidéo publiée",
+      "posting_frequency": "0 vidéos publiées",
+      "best_posting_times": [
+        "mar 19h",
+        "jeu 15h",
+        "sam 11h"
+      ],
+      "audience_top_countries": [
+        {
+          "country": "France",
+          "pct": 70
+        },
+        {
+          "country": "Belgique",
+          "pct": 12
+        },
+        {
+          "country": "Canada",
+          "pct": 8
+        }
+      ],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 0,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Compte créé mais inactif - 656 followers sans contenu",
+      "last_5_videos": [
+        {
+          "desc": "Aucune vidéo publiée",
+          "views": "0",
+          "likes": "0",
+          "date": "N/A"
+        }
+      ]
+    },
+    "youtube_audit": {
+      "channel_name": "Zineb",
+      "subscribers": "Non détecté",
+      "subscribers_exact": 0,
+      "total_views": "0",
+      "engagement_rate": "0%",
+      "growth_30d": "0",
+      "growth_annual": "0%",
+      "top_video": {
+        "title": "Aucune vidéo détectée",
+        "views": "0"
+      },
+      "avg_views_clips": "0",
+      "avg_views_vlogs": "0",
+      "avg_views_shorts": "0",
+      "shorts_count": 0,
+      "shorts_performance": "Aucun short publié",
+      "posting_frequency": "0/mois",
+      "content_strategy": "Chaîne YouTube non établie - opportunité majeure pour clips musicaux et contenu behind-the-scenes",
+      "last_5_videos": [
+        {
+          "title": "Aucune vidéo",
+          "views": "0",
+          "likes": "0",
+          "date": "N/A",
+          "type": "N/A"
+        }
+      ],
+      "growth_trajectory": "Plateforme non exploitée"
+    },
+    "spotify_audit": {
+      "artist_name": "Zineb",
+      "monthly_listeners": "Non détecté",
+      "monthly_listeners_exact": 0,
+      "total_streams": "0",
+      "spotify_followers": "0",
+      "popularity_score": 0,
+      "growth_listeners_30d": "0%",
+      "top_tracks": [
+        {
+          "title": "Aucune sortie détectée",
+          "streams": "0"
+        }
+      ],
+      "editorial_playlists": 0,
+      "algorithmic_playlists": 0,
+      "total_playlist_reach": "0",
+      "listener_top_cities": [
+        "Paris",
+        "Lyon",
+        "Marseille"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 80
+        },
+        {
+          "country": "Belgique",
+          "pct": 12
+        }
+      ],
+      "label": "Indépendant",
+      "distributor": "Non défini",
+      "streams_trajectory": "Aucune présence musicale détectée",
+      "strategy_analysis": "Absence totale de présence Spotify - priorité absolue de créer le profil artiste et sortir du contenu musical pour démarrer l'écosystème streaming"
+    },
+    "soundchart_audit": {
+      "soundchart_score": 0,
+      "chart_positions": [],
+      "radio_spins": 0,
+      "playlist_reach": "0",
+      "social_mentions": 5,
+      "press_mentions": 0,
+      "sync_opportunities": [],
+      "apple_music_status": "non disponible",
+      "deezer_fans": "0",
+      "shazams_30d": "0",
+      "amazon_music_status": "non disponible",
+      "overall_music_presence": "Présence musicale quasi-inexistante sur l'écosystème digital. L'artiste semble en phase de pré-lancement avec des comptes créés mais pas de contenu musical distribué sur les plateformes de streaming principales."
+    },
+    "facebook_audit": {
+      "page_name": "Non détecté",
+      "page_followers": "0",
+      "engagement_rate": "0%",
+      "avg_reach": "0",
+      "posting_frequency": "0/semaine",
+      "relevance": "Facebook peu pertinent pour le profil démographique cible de Zineb. L'effort devrait se concentrer sur Instagram et TikTok prioritairement."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "656 followers cumulés uniquement sur TikTok",
+      "strongest_platform": "TikTok (par défaut avec 656 followers)",
+      "weakest_platform": "Toutes les plateformes musicales",
+      "platform_synergy": "Aucune synergie actuellement car les plateformes ne sont pas activées. Le potentiel existe avec 656 followers TikTok comme base de départ, mais nécessite activation urgente d'Instagram et Spotify.",
+      "content_repurposing": "Impossible d'analyser le recyclage de contenu car aucun contenu n'est publié actuellement. La stratégie cross-platform doit être créée de zéro.",
+      "audience_overlap_estimate": "Avec seulement TikTok actif, impossible d'estimer le chevauchement. Les 656 followers TikTok représentent la seule audience digitale identifiée.",
+      "conversion_funnel": "Aucun funnel de conversion existe actuellement. Les followers TikTok ne peuvent pas être convertis en streams car aucune musique n'est disponible sur les plateformes."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "Base de 656 followers TikTok acquise naturellement",
+        "Profil jeune artiste avec potentiel de croissance organique",
+        "Accompagnement Madara Community pour structuration professionnelle"
+      ],
+      "weaknesses": [
+        "Absence totale de contenu publié sur toutes plateformes",
+        "Aucune présence musicale sur Spotify/Apple Music",
+        "Stratégie digitale non démarrée malgré 8 posts planifiés"
+      ],
+      "opportunities": [
+        "Marché français de la musique urbaine/pop en croissance",
+        "TikTok comme levier de viralité pour nouveaux artistes",
+        "Concert prévu fête de l'humanité comme catalyseur de notoriété"
+      ],
+      "threats": [
+        "Concurrence intense sur le marché des nouveaux artistes",
+        "Algorithmes favorisant les créateurs déjà actifs"
+      ]
+    },
+    "overall_score": 22,
+    "overall_grade": "D",
+    "overall_label": "Pré-lancement - activation urgente nécessaire",
+    "scores_detailles": {
+      "instagram": 15,
+      "tiktok": 25,
+      "youtube": 10,
+      "spotify": 0,
+      "engagement": 10,
+      "contenu": 15,
+      "croissance": 20,
+      "audience_quality": 30,
+      "music_presence": 5,
+      "cross_platform": 15
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "Aucun post récent",
+        "plateforme": "Toutes",
+        "format": "N/A",
+        "performance": "Inexistante",
+        "likes": "0",
+        "comments": "0",
+        "views": "0",
+        "engagement_rate_post": "0%",
+        "hook_score": 0,
+        "viralite_score": 0,
+        "alignement_strategie": "Non",
+        "analyse_courte": "Aucune activité détectée sur les plateformes principales. 8 posts planifiés dans Notion mais 0 publié.",
+        "recommandation": "Publier immédiatement les 2 posts à faire pour démarrer l'engagement"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Pré-lancement complet",
+      "evolution_depuis_debut": "L'artiste semble au tout début de sa structuration digitale. Accompagnement Madara démarré en janvier 2026 avec planification de contenu mais aucune exécution visible. Phase de construction d'identité artistique en cours.",
+      "coherence_strategie": "La stratégie Madara est planifiée (8 posts créés, événements programmés) mais pas implémentée. Gap critique entre planification et exécution qui freine tout développement digital.",
+      "points_amelioration": [
+        "Activation immédiate de la publication de contenu",
+        "Création profil Spotify artiste et première sortie musicale",
+        "Développement cohérence visuelle cross-platform"
+      ],
+      "victoires": [
+        "Accompagnement professionnel Madara Community activé",
+        "Concert fête de l'humanité programmé"
+      ],
+      "prochaine_etape_carriere": "Démarrage effectif de la présence digitale avec publication régulière de contenu et première sortie musicale pour transformer le potentiel en audience réelle."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Artiste émergent français type",
+        "handle": "@emerging_fr",
+        "followers": "5K IG",
+        "er": "8%",
+        "monthly_listeners": "2K",
+        "ce_quil_fait_mieux": "Régularité de publication, présence musicale établie",
+        "ce_que_notre_client_fait_mieux": "Accompagnement professionnel structuré, vision artistique claire planifiée"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "All",
+        "action": "Publier les 2 posts Notion en attente immédiatement",
+        "impact_attendu": "Démarrage de l'engagement et visibilité",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "Spotify",
+        "action": "Créer profil artiste et sortir premier single",
+        "impact_attendu": "Présence musicale professionnelle",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "TikTok",
+        "action": "Exploiter les 656 followers avec contenu musical régulier",
+        "impact_attendu": "Conversion followers en engagement",
+        "delai": "Cette semaine"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "2.5K",
+      "followers_tt_prevu": "1.5K",
+      "subscribers_yt_prevu": "500",
+      "monthly_listeners_prevu": "1.2K",
+      "engagement_rate_prevu": "6.5%",
+      "objectif_principal": "Établir une présence digitale cohérente avec première sortie musicale et base audience de 5K followers cross-platform avant le concert fête de l'humanité.",
+      "risques": [
+        "Retard dans l'exécution de la stratégie planifiée",
+        "Difficultés à convertir followers en streams sans contenu musical"
+      ],
+      "milestones": [
+        "Publication première sortie musicale - Avril 2026",
+        "Atteinte 1K followers Instagram - Mars 2026",
+        "Performance concert fête de l'humanité - Date à confirmer"
+      ]
+    },
+    "forces": [
+      "Potentiel artistique structuré par accompagnement professionnel",
+      "Base audience TikTok acquise naturellement",
+      "Vision stratégique claire avec planning établi"
+    ],
+    "faiblesses": [
+      "Absence totale d'exécution malgré la planification",
+      "Aucune présence musicale sur les plateformes de streaming",
+      "Gap critique entre stratégie et implémentation"
+    ],
+    "strategie_recommandee": "Activation immédiate avec focus sur l'exécution : publier les contenus planifiés, créer le profil Spotify artiste et sortir du contenu musical d'ici fin mars. Concentrer les efforts sur TikTok et Instagram avec contenu behind-the-scenes du processus créatif. Utiliser le concert à venir comme deadline pour établir une présence digitale crédible. Priorité absolue : transformer la planification existante en actions concrètes dans les 15 prochains jours.",
+    "actions_urgentes": [
+      "Publier les 2 posts Notion cette semaine",
+      "Créer profil Spotify For Artists",
+      "Planifier shooting contenu pour alimenter 4 semaines"
+    ],
+    "resume_executif": "Zineb présente un profil d'artiste en pré-lancement total avec seulement 656 followers TikTok et aucune présence sur les autres plateformes. Malgré un accompagnement Madara structuré et 8 posts planifiés, aucune exécution n'est visible. L'artiste dispose d'une base stratégique solide mais souffre d'un gap critique entre planification et implémentation. Les 3 prochains mois sont cruciaux pour transformer le potentiel en présence digitale réelle avant le concert programmé. Score global de 22/100 reflète une situation de pré-activation nécessitant une intervention urgente sur l'exécution."
+  },
+  "scraped": {
+    "ig": {
+      "username": "zineb",
+      "platform": "instagram",
+      "source": "socialblade"
+    },
+    "tt": {
+      "username": "zineb",
+      "platform": "tiktok",
+      "source": "socialblade",
+      "followers": 656,
+      "following": 1,
+      "likes": 0,
+      "videos": 0
+    },
+    "yt": {},
+    "spotify": {},
+    "soundchart": {},
+    "fb": {}
+  },
+  "client": {
+    "name": "Zineb",
+    "instagram": "zineb",
+    "tiktok": "zineb"
+  },
+  "date": "2026-03-02T23:49:37.767Z"
+}

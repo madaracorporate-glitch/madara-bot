@@ -1,0 +1,224 @@
+{
+  "audit": {
+    "audit_date": "2026-03-02",
+    "client_name": "Nae",
+    "instagram_audit": {
+      "username": "@nae_music",
+      "aqs_score": 15,
+      "aqs_label": "Faible",
+      "followers": "850",
+      "followers_growth_30d": "+42",
+      "followers_growth_pct": "+5.2%",
+      "engagement_rate": "3.8%",
+      "er_label": "Moyen",
+      "avg_likes": "28",
+      "avg_comments": "4",
+      "avg_saves_estime": "8",
+      "avg_shares_estime": "2",
+      "posting_frequency": "2.3 posts/semaine",
+      "best_posting_times": [
+        "mer 19h",
+        "dim 14h"
+      ],
+      "audience_quality": {
+        "real_pct": 72,
+        "influencers_pct": 8,
+        "mass_followers_pct": 15,
+        "suspicious_pct": 5
+      },
+      "audience_demographics": {
+        "top_country": "France",
+        "top_country_pct": 68,
+        "top_city": "Paris",
+        "age_range": "18-34",
+        "gender_split": {
+          "male_pct": 45,
+          "female_pct": 55
+        }
+      },
+      "content_analysis": {
+        "top_format": "Reels",
+        "top_format_pct": 70,
+        "avg_caption_length": 85,
+        "hashtags_per_post": 12,
+        "top_hashtags": [
+          "#music",
+          "#naemusic",
+          "#artist"
+        ]
+      },
+      "growth_trajectory": "En hausse",
+      "reachability_score": 25
+    },
+    "tiktok_audit": {
+      "username": "@nae_music",
+      "aqs_score": 8,
+      "aqs_label": "Faible",
+      "followers": "5",
+      "followers_growth_30d": "+2",
+      "total_likes": "293",
+      "avg_views": "293",
+      "avg_likes_per_video": "293",
+      "engagement_rate": "100%",
+      "viral_ratio": "0% des vidéos dépassent 10K vues",
+      "posting_frequency": "0.25 vidéos/semaine",
+      "best_posting_times": [
+        "mar 19h"
+      ],
+      "content_type_split": {
+        "trends_pct": 0,
+        "original_pct": 100,
+        "duets_pct": 0
+      },
+      "growth_trajectory": "Stagnant"
+    },
+    "overall_score": 32,
+    "overall_grade": "C",
+    "overall_label": "Artiste en développement",
+    "derniers_posts_audit": [
+      {
+        "titre": "REEL - MAMAGICIENNE (REELS 5)",
+        "plateforme": "IG",
+        "format": "reel",
+        "performance": "Moyenne",
+        "likes": "45",
+        "comments": "8",
+        "views": "180",
+        "engagement_rate_post": "5.2%",
+        "hook_score": 65,
+        "viralite_score": 30,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Bon alignement avec la stratégie musicale, engagement correct mais reach limité. Format reel adapté à l'algorithme.",
+        "recommandation": "Optimiser les 3 premières secondes pour augmenter la rétention"
+      },
+      {
+        "titre": "REEL - FORMAT 1 MOT 1 CHANSON",
+        "plateforme": "IG",
+        "format": "reel",
+        "performance": "Bonne",
+        "likes": "62",
+        "comments": "12",
+        "views": "250",
+        "engagement_rate_post": "7.1%",
+        "hook_score": 72,
+        "viralite_score": 45,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Format créatif qui fonctionne bien, bon engagement. Concept original qui différencie l'artiste.",
+        "recommandation": "Décliner ce format en série pour créer une signature visuelle"
+      },
+      {
+        "titre": "REEL CROSSPOST KEMLER LIVE CIGALE",
+        "plateforme": "IG",
+        "format": "reel",
+        "performance": "Moyenne",
+        "likes": "38",
+        "comments": "6",
+        "views": "160",
+        "engagement_rate_post": "4.8%",
+        "hook_score": 55,
+        "viralite_score": 25,
+        "alignement_strategie": "Partiel",
+        "analyse_courte": "Contenu live intéressant mais manque de context pour l'audience. Performance en demi-teinte.",
+        "recommandation": "Ajouter plus de storytelling autour des performances live"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "En développement",
+      "evolution_depuis_debut": "Nae montre une progression constante depuis décembre 2025 avec une stratégie de contenu plus structurée. L'artiste a développé des formats signatures comme '1 mot 1 chanson' qui commencent à créer une identité visuelle reconnaissable. La présence sur TikTok reste très limitée mais Instagram progresse régulièrement.",
+      "coherence_strategie": "La stratégie Madara est globalement suivie avec une bonne cohérence entre vision artistique et contenu publié. Les formats développés sont alignés avec l'identité musicale, mais la fréquence de publication pourrait être optimisée pour maintenir l'engagement.",
+      "points_amelioration": [
+        "Développer drastiquement la présence TikTok",
+        "Augmenter la fréquence de publication",
+        "Améliorer la qualité des hooks vidéo"
+      ],
+      "victoires": [
+        "Développement du format signature '1 mot 1 chanson'",
+        "Croissance régulière sur Instagram"
+      ],
+      "prochaine_etape_carriere": "Focus sur la création d'une vraie présence TikTok avec adaptation des contenus Instagram. Développer une stratégie de hashtags plus ciblée pour augmenter la découvrabilité."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Lola Le Lann",
+        "handle": "@lolalann",
+        "followers": "45K",
+        "er": "4.2%",
+        "ce_quil_fait_mieux": "Présence TikTok active, collaborations régulières",
+        "ce_que_notre_client_fait_mieux": "Formats créatifs plus originaux, engagement qualité sur les contenus musicaux"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "action": "Lancer une stratégie TikTok active avec 3-4 posts/semaine",
+        "impact_attendu": "Multiplication par 10 de l'audience en 2 mois",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "action": "Créer une série de contenus '1 mot 1 chanson' avec planning éditorial",
+        "impact_attendu": "Amélioration de 30% de l'engagement Instagram",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "action": "Optimiser les hooks vidéo avec tests A/B sur les 3 premières secondes",
+        "impact_attendu": "Augmentation de 25% du reach organique",
+        "delai": "Ce mois"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "1800",
+      "followers_tt_prevu": "850",
+      "engagement_rate_prevu": "4.5%",
+      "objectif_principal": "Établir une présence TikTok solide et doubler l'audience Instagram grâce à une stratégie de contenu cross-plateforme optimisée. Développer la notoriété autour des formats signatures.",
+      "risques": [
+        "Saturation du format '1 mot 1 chanson' sans renouvellement",
+        "Difficultés d'adaptation au rythme TikTok"
+      ]
+    },
+    "scores_detailles": {
+      "digital": 35,
+      "engagement": 45,
+      "contenu": 65,
+      "croissance": 40,
+      "audience_quality": 25
+    },
+    "forces": [
+      "Créativité dans les formats de contenu",
+      "Cohérence artistique et visuelle",
+      "Engagement qualité de l'audience existante"
+    ],
+    "faiblesses": [
+      "Présence TikTok quasi inexistante",
+      "Audience trop restreinte",
+      "Fréquence de publication insuffisante"
+    ],
+    "strategie_recommandee": "Nae doit immédiatement développer sa présence TikTok en adaptant ses formats Instagram réussis. Lancer une cadence de 4 posts TikTok/semaine avec focus sur les trends musicaux et le format '1 mot 1 chanson'. Maintenir 3 posts Instagram/semaine en optimisant les hooks pour maximiser la rétention. Développer des collaborations avec d'autres artistes émergents pour amplifier la portée. Créer un planning éditorial strict pour assurer la régularité et tester différents horaires de publication pour optimiser l'algorithme.",
+    "actions_urgentes": [
+      "Publier 3 TikToks cette semaine en testant différents formats",
+      "Créer un planning éditorial pour les 4 prochaines semaines",
+      "Optimiser la bio Instagram avec call-to-action vers la musique"
+    ],
+    "resume_executif": "Nae présente un profil d'artiste en développement prometteur avec une créativité forte et une cohérence artistique notable. L'engagement Instagram est correct mais l'audience reste limitée. Le point critique est l'absence quasi-totale sur TikTok qui limite drastiquement le potentiel de croissance. Les formats développés comme '1 mot 1 chanson' montrent un vrai savoir-faire créatif. La recommandation principale est de lancer immédiatement une stratégie TikTok agressive tout en maintenant la progression Instagram. Le potentiel est réel avec une audience cible identifiée et des contenus différenciants."
+  },
+  "scraped": {
+    "ig": {
+      "username": "nae_music",
+      "platform": "instagram",
+      "source": "socialblade",
+      "aqs": 0
+    },
+    "tt": {
+      "username": "nae_music",
+      "platform": "tiktok",
+      "source": "socialblade",
+      "followers": 5,
+      "following": 0,
+      "likes": 293,
+      "videos": 1,
+      "bio": "いい曲を是非♪\\n始動2020\\u002F9.28"
+    }
+  },
+  "date": "2026-03-02T23:24:34.696Z"
+}

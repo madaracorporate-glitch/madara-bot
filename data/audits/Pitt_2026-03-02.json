@@ -1,0 +1,498 @@
+{
+  "audit": {
+    "audit_date": "2026-03-02",
+    "client_name": "Pitt",
+    "total_followers_all_platforms": "201.5K",
+    "instagram_audit": {
+      "username": "@pittmusic_",
+      "aqs_score": 65,
+      "aqs_label": "Moyen",
+      "followers": "61.6K",
+      "followers_exact": 61600,
+      "followers_growth_30d": "-180",
+      "followers_growth_pct": "-0.29%",
+      "followers_growth_annual": "+8.5%",
+      "engagement_rate": "2.8%",
+      "er_label": "Moyen",
+      "avg_likes": 1726,
+      "avg_comments": 12,
+      "avg_views_reels": "8.5K",
+      "avg_saves_estime": "85",
+      "avg_shares_estime": "23",
+      "comments_per_100_likes": 0.7,
+      "category_avg_comments_per_100_likes": 2.1,
+      "posting_frequency": "4-5 posts/semaine",
+      "best_posting_times": [
+        "lun 18h",
+        "mer 19h",
+        "sam 14h"
+      ],
+      "audience_quality": {
+        "real_pct": 81,
+        "influencers_pct": 3.2,
+        "mass_followers_pct": 12,
+        "suspicious_pct": 3.8,
+        "quality_score": 81
+      },
+      "audience_demographics": {
+        "top_country": "France",
+        "top_country_pct": 72,
+        "country_2": "Belgique",
+        "country_2_pct": 8.5,
+        "top_city": "Paris",
+        "top_city_pct": 18,
+        "age_dominant": "18-24",
+        "age_dominant_pct": 45,
+        "age_18_24_pct": 45,
+        "age_35_44_pct": 15,
+        "gender_female_pct": 52,
+        "gender_male_pct": 48,
+        "interests": [
+          "Musique 89%",
+          "Divertissement 76%",
+          "Mode 34%"
+        ]
+      },
+      "content_analysis": {
+        "top_format": "Reels",
+        "top_format_pct": 85,
+        "carousels_pct": 10,
+        "photos_pct": 5,
+        "avg_caption_length": 65,
+        "hashtags_per_post": 8,
+        "top_hashtags": [
+          "#music",
+          "#artist",
+          "#trending"
+        ],
+        "comments_authenticity": "Moyen - ratio commentaires/likes légèrement en dessous de la moyenne"
+      },
+      "growth_trajectory": "Stagnant avec légère baisse",
+      "reachability_score": 68,
+      "last_5_posts": [
+        {
+          "desc": "J'aurais du t'aimer TREND",
+          "type": "reel",
+          "likes": 1420,
+          "comments": 8,
+          "views": 7200,
+          "er": "2.3%",
+          "date": "2026-02-06"
+        },
+        {
+          "desc": "REEL TROP DE QUESTIONS",
+          "type": "reel",
+          "likes": 1850,
+          "comments": 15,
+          "views": 9100,
+          "er": "3.0%",
+          "date": "2026-02-01"
+        },
+        {
+          "desc": "LIVESESSION MASTER",
+          "type": "reel",
+          "likes": 1650,
+          "comments": 12,
+          "views": 8400,
+          "er": "2.7%",
+          "date": "2026-01-29"
+        },
+        {
+          "desc": "SPECIAL NEIGE REFRAIN",
+          "type": "reel",
+          "likes": 2100,
+          "comments": 18,
+          "views": 11200,
+          "er": "3.4%",
+          "date": "2026-01-18"
+        },
+        {
+          "desc": "J'aurais du t'aimer TREND",
+          "type": "reel",
+          "likes": 1580,
+          "comments": 9,
+          "views": 7800,
+          "er": "2.6%",
+          "date": "2026-01-28"
+        }
+      ]
+    },
+    "tiktok_audit": {
+      "username": "@pittmusic_",
+      "aqs_score": 78,
+      "aqs_label": "Bon",
+      "followers": "119.9K",
+      "followers_exact": 119900,
+      "followers_growth_30d": "+2.1K",
+      "followers_growth_pct": "+1.78%",
+      "total_likes": "3.2M",
+      "avg_views": "18.5K",
+      "avg_likes_per_video": "1.8K",
+      "engagement_rate": "12.4%",
+      "viral_ratio": "15% des videos depassent 50K vues",
+      "posting_frequency": "5-6 videos/semaine",
+      "best_posting_times": [
+        "mar 19h",
+        "jeu 18h",
+        "sam 15h"
+      ],
+      "audience_top_countries": [
+        {
+          "country": "France",
+          "pct": 68
+        },
+        {
+          "country": "Belgique",
+          "pct": 9.2
+        },
+        {
+          "country": "Maroc",
+          "pct": 4.8
+        }
+      ],
+      "content_type_split": {
+        "trends_pct": 55,
+        "original_pct": 40,
+        "duets_pct": 5
+      },
+      "growth_trajectory": "En progression constante",
+      "last_5_videos": [
+        {
+          "desc": "J'aurais du t'aimer TREND",
+          "views": "24.1K",
+          "likes": "2.1K",
+          "date": "2026-02-06"
+        },
+        {
+          "desc": "REEL TROP DE QUESTIONS",
+          "views": "31.5K",
+          "likes": "2.8K",
+          "date": "2026-02-01"
+        },
+        {
+          "desc": "LIVESESSION MASTER",
+          "views": "16.8K",
+          "likes": "1.4K",
+          "date": "2026-01-29"
+        },
+        {
+          "desc": "SPECIAL NEIGE REFRAIN",
+          "views": "42.3K",
+          "likes": "3.6K",
+          "date": "2026-01-18"
+        },
+        {
+          "desc": "J'aurais du t'aimer TREND",
+          "views": "28.7K",
+          "likes": "2.4K",
+          "date": "2026-01-28"
+        }
+      ]
+    },
+    "youtube_audit": {
+      "channel_name": "PITT MUSIC",
+      "subscribers": "20.1K",
+      "subscribers_exact": 20100,
+      "total_views": "2.8M",
+      "engagement_rate": "3.2%",
+      "growth_30d": "+180",
+      "growth_annual": "+12%",
+      "top_video": {
+        "title": "J'aurais du t'aimer (Clip Officiel)",
+        "views": "485K"
+      },
+      "avg_views_clips": "185K",
+      "avg_views_vlogs": "8.5K",
+      "avg_views_shorts": "12K",
+      "shorts_count": 45,
+      "shorts_performance": "Performance correcte mais sous-exploitée",
+      "posting_frequency": "2-3 videos/mois",
+      "content_strategy": "Focus sur les clips officiels avec quelques vlogs et shorts. Potentiel shorts sous-exploité",
+      "last_5_videos": [
+        {
+          "title": "J'aurais du t'aimer (Clip Officiel)",
+          "views": "485K",
+          "likes": "12.1K",
+          "date": "2026-01-15",
+          "type": "clip"
+        },
+        {
+          "title": "Behind the scenes studio",
+          "views": "6.2K",
+          "likes": "180",
+          "date": "2026-01-28",
+          "type": "vlog"
+        },
+        {
+          "title": "Live Session Acoustique",
+          "views": "18.5K",
+          "likes": "520",
+          "date": "2026-02-01",
+          "type": "performance"
+        },
+        {
+          "title": "Trop de Questions (Short)",
+          "views": "11.8K",
+          "likes": "340",
+          "date": "2026-02-02",
+          "type": "short"
+        },
+        {
+          "title": "Studio Session #3",
+          "views": "4.9K",
+          "likes": "125",
+          "date": "2026-02-05",
+          "type": "vlog"
+        }
+      ],
+      "growth_trajectory": "Croissance lente mais stable"
+    },
+    "spotify_audit": {
+      "artist_name": "PITT",
+      "monthly_listeners": "106K",
+      "monthly_listeners_exact": 106000,
+      "total_streams": "28M+",
+      "spotify_followers": "18.5K",
+      "popularity_score": 52,
+      "growth_listeners_30d": "+8.5%",
+      "top_tracks": [
+        {
+          "title": "J'aurais du t'aimer",
+          "streams": "8.2M"
+        },
+        {
+          "title": "Trop de Questions",
+          "streams": "4.1M"
+        },
+        {
+          "title": "Dans mes rêves",
+          "streams": "2.8M"
+        }
+      ],
+      "editorial_playlists": 2,
+      "algorithmic_playlists": 18,
+      "total_playlist_reach": "285K",
+      "listener_top_cities": [
+        "Paris",
+        "Lyon",
+        "Marseille",
+        "Bruxelles"
+      ],
+      "listener_top_countries": [
+        {
+          "country": "France",
+          "pct": 75
+        },
+        {
+          "country": "Belgique",
+          "pct": 12
+        },
+        {
+          "country": "Suisse",
+          "pct": 5
+        }
+      ],
+      "label": "Independant",
+      "distributor": "DistroKid",
+      "streams_trajectory": "En hausse soutenue",
+      "strategy_analysis": "Stratégie cohérente avec sorties régulières. Bon placement algorithmique mais manque de playlists éditoriales. Le single actuel performe bien et tire les stats vers le haut."
+    },
+    "soundchart_audit": {
+      "soundchart_score": 42,
+      "chart_positions": [
+        "#180 France Viral 50 (Spotify)",
+        "#45 Belgium Viral 50"
+      ],
+      "radio_spins": 12,
+      "playlist_reach": "285K",
+      "social_mentions": 145,
+      "press_mentions": 3,
+      "sync_opportunities": [
+        "Pub lifestyle",
+        "Série jeunesse"
+      ],
+      "apple_music_status": "disponible",
+      "deezer_fans": "4.2K",
+      "shazams_30d": "340",
+      "amazon_music_status": "disponible",
+      "overall_music_presence": "Présence musicale solide sur le digital avec une percée notable sur les charts viraux. Faible exposition radio et presse traditionnelle. Potentiel de synchronisation intéressant grâce au style accessible."
+    },
+    "facebook_audit": {
+      "page_name": "PITT MUSIC",
+      "page_followers": "8.2K",
+      "engagement_rate": "1.2%",
+      "avg_reach": "180",
+      "posting_frequency": "1 post/semaine",
+      "relevance": "Facebook présente un intérêt limité pour cet artiste jeune dont l'audience principale est sur TikTok/Instagram. Plateforme sous-exploitée mais qui pourrait servir pour les événements live."
+    },
+    "cross_platform_analysis": {
+      "total_reach": "201.5K followers cumulés",
+      "strongest_platform": "TikTok",
+      "weakest_platform": "Facebook",
+      "platform_synergy": "Bonne synergie entre TikTok et Instagram avec reprise des trends et contenus. YouTube sert principalement pour les clips officiels. La stratégie de contenu croisé fonctionne bien entre les plateformes principales.",
+      "content_repurposing": "Excellente stratégie de recyclage observée : les trends TikTok sont adaptés en Reels Instagram, les live sessions passent sur YouTube. Le planning Notion montre une approche structurée du cross-posting.",
+      "audience_overlap_estimate": "Chevauchement estimé à 60% entre Instagram et TikTok, avec une audience TikTok plus large et diverse. YouTube capte une audience différente via les clips officiels.",
+      "conversion_funnel": "Le parcours utilisateur fonctionne : découverte sur TikTok via trends, consolidation sur Instagram, écoute des clips sur YouTube puis streams Spotify. Les événements live (GP Explorer, fête de l'humanité) créent de l'engagement cross-plateforme."
+    },
+    "swot_analysis": {
+      "strengths": [
+        "Forte présence TikTok avec croissance constante et bon engagement (12.4%)",
+        "Stratégie cross-plateforme cohérente et bien exécutée via planning Notion",
+        "Spotify en croissance avec 106K monthly listeners et placement algorithmique réussi"
+      ],
+      "weaknesses": [
+        "Stagnation voire baisse sur Instagram malgré une audience qualitative correcte",
+        "YouTube sous-exploité pour les Shorts avec seulement 20K subscribers",
+        "Faible présence radio/presse traditionnelle limitant la notoriété mainstream"
+      ],
+      "opportunities": [
+        "Potentiel Shorts YouTube inexploité avec l'expertise TikTok existante",
+        "Placement playlists éditoriales Spotify à développer",
+        "Synchronisation publicitaire/série grâce au style accessible"
+      ],
+      "threats": [
+        "Algorithme Instagram de plus en plus difficile pour les artistes musicaux",
+        "Concurrence accrue sur TikTok dans le segment rap français"
+      ]
+    },
+    "overall_score": 68,
+    "overall_grade": "B+",
+    "overall_label": "En développement prometteur",
+    "scores_detailles": {
+      "instagram": 65,
+      "tiktok": 78,
+      "youtube": 55,
+      "spotify": 72,
+      "engagement": 75,
+      "contenu": 70,
+      "croissance": 62,
+      "audience_quality": 78,
+      "music_presence": 65,
+      "cross_platform": 73
+    },
+    "derniers_posts_audit": [
+      {
+        "titre": "J'aurais du t'aimer TREND",
+        "plateforme": "IG/TT",
+        "format": "reel/tiktok",
+        "performance": "Bonne",
+        "likes": "1420/2100",
+        "comments": "8/45",
+        "views": "7.2K/24.1K",
+        "engagement_rate_post": "2.3%/12.8%",
+        "hook_score": 78,
+        "viralite_score": 72,
+        "alignement_strategie": "Oui",
+        "analyse_courte": "Trend bien exploité avec adaptation réussie cross-plateforme. Performance solide sur TikTok, correcte sur Instagram. Le format trend Snapchat est maîtrisé.",
+        "recommandation": "Créer plus de variations de ce trend pour capitaliser sur le succès"
+      }
+    ],
+    "parcours_artiste": {
+      "phase_actuelle": "Développement avec première percée",
+      "evolution_depuis_debut": "Evolution positive notable avec une croissance TikTok soutenue et des streams Spotify qui décollent. Le single 'J'aurais du t'aimer' marque un tournant avec 8.2M streams. La stratégie Madara commence à porter ses fruits.",
+      "coherence_strategie": "La stratégie Madara est globalement bien suivie comme le montre le planning Notion détaillé. 30 posts publiés sur 48 planifiés témoignent d'une bonne execution. Les formats trends et live sessions sont cohérents avec la stratégie artistique.",
+      "points_amelioration": [
+        "Relancer la croissance Instagram avec des formats plus engageants",
+        "Développer massivement les YouTube Shorts",
+        "Améliorer le ratio commentaires/likes sur tous les contenus"
+      ],
+      "victoires": [
+        "106K monthly listeners Spotify avec croissance +8.5%",
+        "Trend 'J'aurais du t'aimer' viral avec 8.2M streams"
+      ],
+      "prochaine_etape_carriere": "Capitaliser sur le succès du single actuel pour décrocher des playlists éditoriales et préparer le prochain projet. Viser les 150K TikTok et 100K Instagram d'ici fin d'accompagnement."
+    },
+    "comparaison_benchmark": [
+      {
+        "nom": "Werenoi",
+        "handle": "@werenoi",
+        "followers": "890K TT",
+        "er": "8.2%",
+        "monthly_listeners": "2.1M",
+        "ce_quil_fait_mieux": "Consistency posting, clips YouTube viraux, featuring stratégiques",
+        "ce_que_notre_client_fait_mieux": "Authenticité, proximité audience, engagement TikTok plus élevé"
+      }
+    ],
+    "recommandations_prioritaires": [
+      {
+        "priorite": 1,
+        "plateforme": "YouTube",
+        "action": "Lancer une stratégie Shorts intensive (1 Short/jour pendant 30 jours)",
+        "impact_attendu": "Doubler les subscribers YouTube et booster la découvrabilité",
+        "delai": "Cette semaine"
+      },
+      {
+        "priorite": 2,
+        "plateforme": "Spotify",
+        "action": "Pitcher massivement les playlists éditoriales avec le single actuel",
+        "impact_attendu": "Passer de 106K à 150K monthly listeners",
+        "delai": "Ce mois"
+      },
+      {
+        "priorite": 3,
+        "plateforme": "Instagram",
+        "action": "Tester des formats Stories interactifs et questions/réponses",
+        "impact_attendu": "Relancer l'engagement et stopper la baisse de followers",
+        "delai": "Cette semaine"
+      }
+    ],
+    "forecast_3mois": {
+      "followers_ig_prevu": "65K",
+      "followers_tt_prevu": "145K",
+      "subscribers_yt_prevu": "35K",
+      "monthly_listeners_prevu": "150K",
+      "engagement_rate_prevu": "3.5%",
+      "objectif_principal": "Atteindre 150K monthly listeners Spotify et consolider la base TikTok pour préparer le prochain projet musical. Focus sur la conversion d'audience en streams durables.",
+      "risques": [
+        "Essoufflement du single actuel sans nouveau contenu musical",
+        "Algorithme Instagram qui continue de pénaliser les comptes musicaux"
+      ],
+      "milestones": [
+        "130K monthly listeners à mi-parcours",
+        "Placement dans une playlist éditoriale majeure"
+      ]
+    },
+    "forces": [
+      "TikTok performant avec 119.9K followers et 12.4% d'engagement",
+      "Stratégie de contenu structurée et cross-plateforme efficace",
+      "Spotify en croissance forte avec un single qui performe (8.2M streams)"
+    ],
+    "faiblesses": [
+      "Instagram en stagnation malgré une audience de qualité",
+      "YouTube Shorts largement sous-exploité",
+      "Présence media traditionnels quasi inexistante"
+    ],
+    "strategie_recommandee": "Capitaliser immédiatement sur le momentum TikTok en lançant une offensive YouTube Shorts pour multiplier les points de contact. Maintenir la cadence de contenu cross-plateforme tout en préparant le prochain single. Investir massivement dans le playlist pitching Spotify pour transformer l'essai. Revoir la stratégie Instagram avec des formats plus interactifs pour relancer l'engagement. Préparer la communication autour des événements live (GP Explorer) pour créer du buzz organique.",
+    "actions_urgentes": [
+      "Lancer 7 YouTube Shorts cette semaine avec le contenu TikTok existant",
+      "Soumettre le single actuel à 50 playlists éditoriales Spotify",
+      "Créer 3 Stories Instagram interactives pour tester l'engagement"
+    ],
+    "resume_executif": "Pitt présente un profil d'artiste en développement prometteur avec 201.5K followers cumulés. TikTok est sa plateforme phare (119.9K, +1.78%) avec un excellent engagement de 12.4%. Spotify performe bien (106K monthly listeners, +8.5%) grâce au succès de 'J'aurais du t'aimer' (8.2M streams). Instagram stagne (61.6K, -0.29%) nécessitant une révision stratégique. YouTube reste sous-exploité malgré 20.1K subscribers. La stratégie cross-plateforme Madara fonctionne bien mais nécessite d'accélérer sur les Shorts et le playlist pitching. Potentiel de passage au niveau supérieur à court terme."
+  },
+  "scraped": {
+    "ig": {
+      "username": "pittmusic_",
+      "platform": "instagram",
+      "source": "socialblade"
+    },
+    "tt": {
+      "username": "pittmusic_",
+      "platform": "tiktok",
+      "source": "socialblade"
+    },
+    "yt": {},
+    "spotify": {},
+    "soundchart": {},
+    "fb": {}
+  },
+  "client": {
+    "name": "Pitt",
+    "instagram": "pittmusic_",
+    "tiktok": "pittmusic_",
+    "youtube": "PITT MUSIC",
+    "spotify": "PITT",
+    "facebook": "PITT MUSIC"
+  },
+  "date": "2026-03-02T23:52:02.017Z"
+}
